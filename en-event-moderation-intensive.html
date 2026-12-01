@@ -355,6 +355,7 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 .rf-status.ok { background: var(--wald-soft); color: var(--wald); }
 .rf-status.err { background: #FDECEA; color: #B42318; }
 </style>
+<script src="js/consent.js" defer></script>
 </head>
 <body>
 <svg aria-hidden="true" height="0" style="position:absolute" width="0"><defs>
@@ -522,7 +523,7 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 <label class="rf-full">Role<input autocomplete="organization-title" name="role" type="text"/></label>
 <label class="rf-full">Billing address <span aria-hidden="true" class="rf-req">*</span><textarea autocomplete="street-address" name="billing_address" required=""></textarea></label>
 <label class="rf-full">Notes<textarea name="notes"></textarea></label>
-<label class="rf-check rf-full"><input name="terms_accepted" required="" type="checkbox" value="yes"/><span>I accept the <a href="en-teilnahmebedingungen.html" target="_blank">terms of participation</a> and have read the <a class="ph" href="#datenschutz">[privacy policy]</a>. <span aria-hidden="true" class="rf-req">*</span></span></label>
+<label class="rf-check rf-full"><input name="terms_accepted" required="" type="checkbox" value="yes"/><span>I accept the <a href="en-teilnahmebedingungen.html" target="_blank">terms of participation</a> and have read the <a href="en-datenschutz.html" target="_blank">privacy policy</a>. <span aria-hidden="true" class="rf-req">*</span></span></label>
 </div>
 <p class="rf-note">Your registration is binding. You'll receive the invoice after the workshop.</p>
 <button class="btn btn-primary" type="submit">Register now →</button>
@@ -535,7 +536,7 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 <footer>
 <div class="wrap">
 <span>OrgVolution GmbH · Berlin</span>
-<span style="display:flex;gap:20px"><a href="en-impressum.html">Legal notice</a><a href="en-index.html">Privacy policy</a></span>
+<span style="display:flex;gap:20px"><a href="en-impressum.html">Legal notice</a><a href="en-datenschutz.html">Privacy policy</a><a href="#" data-cookie-settings>Cookie settings</a></span>
 </div>
 </footer>
 <div class="bookbar">

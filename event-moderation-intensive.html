@@ -353,6 +353,7 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 .rf-status.ok { background: var(--wald-soft); color: var(--wald); }
 .rf-status.err { background: #FDECEA; color: #B42318; }
 </style>
+<script src="js/consent.js" defer></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -532,7 +533,7 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
           <label class="rf-full">Role<input type="text" name="role" autocomplete="organization-title"></label>
           <label class="rf-full">Billing address <span class="rf-req" aria-hidden="true">*</span><textarea name="billing_address" autocomplete="street-address" required></textarea></label>
           <label class="rf-full">Notes<textarea name="notes"></textarea></label>
-          <label class="rf-check rf-full"><input type="checkbox" name="terms_accepted" value="yes" required><span>I accept the <a href="teilnahmebedingungen.html" target="_blank">terms of participation</a> and have read the <a href="#datenschutz" class="ph">[privacy policy]</a>. <span class="rf-req" aria-hidden="true">*</span></span></label>
+          <label class="rf-check rf-full"><input type="checkbox" name="terms_accepted" value="yes" required><span>I accept the <a href="teilnahmebedingungen.html" target="_blank">terms of participation</a> and have read the <a href="datenschutz.html" target="_blank">privacy policy</a>. <span class="rf-req" aria-hidden="true">*</span></span></label>
         </div>
         <p class="rf-note">Your registration is binding. You'll receive the invoice after the workshop.</p>
         <button class="btn btn-primary" type="submit">Register now →</button>
@@ -546,7 +547,7 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 <footer>
   <div class="wrap">
     <span>OrgVolution GmbH · Berlin</span>
-    <span style="display:flex;gap:20px"><a href="impressum.html">Impressum</a><a href="index.html">Datenschutz</a></span>
+    <span style="display:flex;gap:20px"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="#" data-cookie-settings>Cookie-Einstellungen</a></span>
   </div>
 </footer>
 
