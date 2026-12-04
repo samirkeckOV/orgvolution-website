@@ -104,13 +104,11 @@ p { margin: 0; }
 .car-dots[hidden] { display: none; }
 .car-dots button { width: 24px; height: 24px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
 .car-dots button::before { content: ""; width: 8px; height: 8px; border-radius: 99px; background: rgba(5,45,28,.25); transition: width .2s, background .2s; }
-.car-dots button[aria-current="true"]::before { width: 24px; background: var(--helios); }
+.car-dots button[aria-current="true"]::before { background: var(--helios); }
 .car-dots button:focus-visible { outline: 3px solid var(--helios); outline-offset: 0; border-radius: 6px; }
-.car-count { margin-left: 10px; font-size: 14px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
 .workshops .car-dots button::before { background: rgba(255,255,255,.35); }
 .workshops .car-dots button[aria-current="true"]::before { background: var(--helios); }
-.workshops .car-count { color: #B7C9BF; }
-
+.workshops 
 /* Logos */
 .logos { padding-block: 40px 56px; }
 .logos .wrap { display: grid; gap: 16px; padding-bottom: 16px; }
@@ -502,43 +500,31 @@ footer a { color: #DCE6E0; }
   document.querySelectorAll('section').forEach(function (sec) {
     var sw = sec.querySelector('.swipe');
     if (!sw || !sec.querySelector('.swipe-hint')) return;
-    var cards = Array.prototype.slice.call(sw.children), n = cards.length;
+    var n = sw.children.length;
     var wrap = document.createElement('div');
     wrap.className = 'car-dots';
-    var btns = cards.map(function (c, i) {
+    var btns = [];
+    for (var k = 0; k < n; k++) (function (k) {
       var b = document.createElement('button');
       b.type = 'button';
-      b.setAttribute('aria-label', 'Karte' + ' ' + (i + 1) + ' / ' + n);
-      b.addEventListener('click', function () { sw.scrollTo({ left: c.offsetLeft - sw.offsetLeft - parseFloat(getComputedStyle(sw).paddingLeft), behavior: 'smooth' }); });
+      b.setAttribute('aria-label', 'Karte ' + (k + 1) + ' / ' + n);
+      b.addEventListener('click', function () {
+        var max = sw.scrollWidth - sw.clientWidth;
+        sw.scrollTo({ left: n > 1 ? max * k / (n - 1) : 0, behavior: 'smooth' });
+      });
       wrap.appendChild(b);
-      return b;
-    });
-    var count = document.createElement('span');
-    count.className = 'car-count';
-    count.setAttribute('aria-hidden', 'true');
-    wrap.appendChild(count);
+      btns.push(b);
+    })(k);
     sw.insertAdjacentElement('afterend', wrap);
     function update() {
       var max = sw.scrollWidth - sw.clientWidth;
       wrap.hidden = max < 8;
-      var pad = parseFloat(getComputedStyle(sw).paddingLeft), left = sw.getBoundingClientRect().left;
-      var reach = 0;
-      cards.forEach(function (c, k) {
-        var pos = c.getBoundingClientRect().left - left - pad + sw.scrollLeft;
-        if (pos <= max + 4) reach = k + 1;
+      var r = sw.getBoundingClientRect();
+      Array.prototype.forEach.call(sw.children, function (c, k) {
+        var cr = c.getBoundingClientRect();
+        var vis = Math.min(cr.right, r.right) - Math.max(cr.left, r.left);
+        if (vis > cr.width * 0.5) btns[k].setAttribute('aria-current', 'true'); else btns[k].removeAttribute('aria-current');
       });
-      reach = Math.max(reach, 1);
-      var i = 0, best = 1e9;
-      for (var k = 0; k < reach; k++) {
-        var d = Math.abs(cards[k].getBoundingClientRect().left - left - pad);
-        if (d < best) { best = d; i = k; }
-      }
-      btns.forEach(function (b, k) {
-        b.hidden = k >= reach;
-        if (k === i) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
-        b.setAttribute('aria-label', 'Karte' + ' ' + (k + 1) + ' / ' + reach);
-      });
-      count.textContent = (i + 1) + ' / ' + reach;
     }
     sw.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', update);
