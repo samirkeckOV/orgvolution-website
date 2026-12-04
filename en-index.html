@@ -84,6 +84,16 @@ p { margin: 0; }
 .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: rgba(255,255,255,.95); color: var(--wald); font-weight: 700; font-size: 15px; text-decoration: none; }
 .chips a:hover { background: var(--helios); }
+@media (max-width: 899px) {
+  .offer-card { display: block; aspect-ratio: auto; background: var(--wald-soft); color: var(--wald); }
+  .photo.offer-card > img { position: relative; display: block; height: 210px; z-index: auto; }
+  .photo.offer-card.scrim::after { display: none; }
+  .offer-card .inner { padding: 18px 18px 20px; gap: 12px; }
+  .offer-card .kicker { color: #8a5d00; }
+  .offer-card h2, .offer-card h2 a { font-size: 28px; color: var(--wald); }
+  .offer-card .chips a { background: #fff; border: 1.5px solid var(--line); min-height: 40px; font-size: 14px; padding: 0 14px; }
+  .offer-card .chips a:hover { background: var(--helios); }
+}
 
 /* Logos */
 .logos { padding-block: 40px 56px; }
