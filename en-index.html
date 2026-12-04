@@ -100,15 +100,17 @@ p { margin: 0; }
   .offer-card h2, .offer-card h2 a { font-size: 36px; }
 }
 
-/* Carousel arrows */
-.car-nav { display: flex; gap: 8px; align-self: center; }
-.car-nav button { width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--wald); background: transparent; color: var(--wald); font: inherit; font-size: 22px; line-height: 1; cursor: pointer; display: grid; place-items: center; padding: 0 0 3px; }
-.car-nav button:hover:not([disabled]) { background: var(--helios); border-color: var(--helios); color: var(--wald); }
-.car-nav button:focus-visible { outline: 3px solid var(--helios); outline-offset: 2px; }
-.car-nav button[disabled] { opacity: .35; cursor: default; }
-.car-nav[hidden] { display: none; }
-.workshops .car-nav button { border-color: rgba(255,255,255,.5); color: #fff; }
-.workshops .car-nav button:hover:not([disabled]) { color: var(--wald); }
+/* Carousel dots */
+.car-dots { display: flex; justify-content: center; align-items: center; gap: 2px; padding: 4px var(--gl, 20px) 0; }
+.car-dots[hidden] { display: none; }
+.car-dots button { width: 24px; height: 24px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+.car-dots button::before { content: ""; width: 8px; height: 8px; border-radius: 99px; background: rgba(5,45,28,.25); transition: width .2s, background .2s; }
+.car-dots button[aria-current="true"]::before { width: 24px; background: var(--helios); }
+.car-dots button:focus-visible { outline: 3px solid var(--helios); outline-offset: 0; border-radius: 6px; }
+.car-count { margin-left: 10px; font-size: 14px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
+.workshops .car-dots button::before { background: rgba(255,255,255,.35); }
+.workshops .car-dots button[aria-current="true"]::before { background: var(--helios); }
+.workshops .car-count { color: #B7C9BF; }
 
 /* Logos */
 .logos { padding-block: 40px 56px; }
@@ -273,7 +275,7 @@ footer a { color: #DCE6E0; }
 </div>
 </section>
 <section aria-label="Services" class="offers" id="angebote">
-<div class="wrap swipe-hint"><p class="eyebrow">Services</p><div class="car-nav"><button type="button" aria-label="Previous">‹</button><button type="button" aria-label="Next">›</button></div></div>
+<div class="wrap swipe-hint"><p class="eyebrow">Services</p></div>
 <div class="swipe">
 <div class="photo scrim offer-card">
 <img alt="" src="img/fuehrung-kraefte.jpg" style="object-position:60% 40%"/>
@@ -356,7 +358,7 @@ footer a { color: #DCE6E0; }
 </section>
 <section aria-labelledby="ws-titel" class="workshops" id="workshops">
 <div class="wrap" style="display:grid;gap:10px">
-<div class="swipe-hint"><p class="kicker">Workshops</p><div class="car-nav"><button type="button" aria-label="Previous">‹</button><button type="button" aria-label="Next">›</button></div></div>
+<div class="swipe-hint"><p class="kicker">Workshops</p></div>
 <h2 id="ws-titel">For inspiration</h2>
 </div>
 <div class="swipe">
@@ -486,19 +488,37 @@ footer a { color: #DCE6E0; }
 
 <script>
 (function () {
-  document.querySelectorAll('.car-nav').forEach(function (nav) {
-    var sec = nav.closest('section'), sw = sec && sec.querySelector('.swipe');
-    if (!sw) return;
-    var prev = nav.children[0], next = nav.children[1];
-    function step() { var c = sw.firstElementChild; return c.getBoundingClientRect().width + 12; }
+  document.querySelectorAll('section').forEach(function (sec) {
+    var sw = sec.querySelector('.swipe');
+    if (!sw || !sec.querySelector('.swipe-hint')) return;
+    var cards = Array.prototype.slice.call(sw.children), n = cards.length;
+    var wrap = document.createElement('div');
+    wrap.className = 'car-dots';
+    var btns = cards.map(function (c, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Card' + ' ' + (i + 1) + ' / ' + n);
+      b.addEventListener('click', function () { sw.scrollTo({ left: c.offsetLeft - sw.offsetLeft - parseFloat(getComputedStyle(sw).paddingLeft), behavior: 'smooth' }); });
+      wrap.appendChild(b);
+      return b;
+    });
+    var count = document.createElement('span');
+    count.className = 'car-count';
+    count.setAttribute('aria-hidden', 'true');
+    wrap.appendChild(count);
+    sw.insertAdjacentElement('afterend', wrap);
     function update() {
       var max = sw.scrollWidth - sw.clientWidth;
-      nav.hidden = max < 8;
-      prev.disabled = sw.scrollLeft < 4;
-      next.disabled = sw.scrollLeft > max - 4;
+      wrap.hidden = max < 8;
+      var i = 0, best = 1e9;
+      cards.forEach(function (c, k) {
+        var d = Math.abs(c.getBoundingClientRect().left - sw.getBoundingClientRect().left - parseFloat(getComputedStyle(sw).paddingLeft));
+        if (d < best) { best = d; i = k; }
+      });
+      if (sw.scrollLeft >= max - 4) i = n - 1;
+      btns.forEach(function (b, k) { if (k === i) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+      count.textContent = (i + 1) + ' / ' + n;
     }
-    prev.addEventListener('click', function () { sw.scrollBy({ left: -step(), behavior: 'smooth' }); });
-    next.addEventListener('click', function () { sw.scrollBy({ left: step(), behavior: 'smooth' }); });
     sw.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', update);
     window.addEventListener('load', update);
