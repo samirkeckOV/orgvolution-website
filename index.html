@@ -521,14 +521,24 @@ footer a { color: #DCE6E0; }
     function update() {
       var max = sw.scrollWidth - sw.clientWidth;
       wrap.hidden = max < 8;
-      var i = 0, best = 1e9;
+      var pad = parseFloat(getComputedStyle(sw).paddingLeft), left = sw.getBoundingClientRect().left;
+      var reach = 0;
       cards.forEach(function (c, k) {
-        var d = Math.abs(c.getBoundingClientRect().left - sw.getBoundingClientRect().left - parseFloat(getComputedStyle(sw).paddingLeft));
-        if (d < best) { best = d; i = k; }
+        var pos = c.getBoundingClientRect().left - left - pad + sw.scrollLeft;
+        if (pos <= max + 4) reach = k + 1;
       });
-      if (sw.scrollLeft >= max - 4) i = n - 1;
-      btns.forEach(function (b, k) { if (k === i) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
-      count.textContent = (i + 1) + ' / ' + n;
+      reach = Math.max(reach, 1);
+      var i = 0, best = 1e9;
+      for (var k = 0; k < reach; k++) {
+        var d = Math.abs(cards[k].getBoundingClientRect().left - left - pad);
+        if (d < best) { best = d; i = k; }
+      }
+      btns.forEach(function (b, k) {
+        b.hidden = k >= reach;
+        if (k === i) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+        b.setAttribute('aria-label', 'Karte' + ' ' + (k + 1) + ' / ' + reach);
+      });
+      count.textContent = (i + 1) + ' / ' + reach;
     }
     sw.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', update);
