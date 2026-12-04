@@ -278,37 +278,39 @@ img { max-width: 100%; }
 @media (min-width: 900px) { .ws-next .wrap { max-width: 860px; } .next-card { min-height: 190px; } }
 </style>
 <style id="design-css">
-/* Design E: App-Karten */
-.dE-hero { padding-block: 8px 0; }
-.dE-card { border-radius: 26px; aspect-ratio: 4 / 5; max-height: 600px; display: flex; align-items: flex-end; }
-.dE-inner { padding: 24px 22px; display: grid; gap: 12px; }
-.dE-card h1 { font-size: clamp(36px, 10vw, 72px); hyphens: manual; overflow-wrap: break-word; }
-.dE-facts { padding-block: 22px 0; }
-.dE-facts .wrap { display: grid; gap: 12px; }
-.dE-pills { margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.dE-pills > div { display: inline-flex; flex-direction: column; gap: 2px; padding: 10px 16px; border-radius: 18px; background: var(--wald-soft); color: var(--wald); max-width: 100%; }
-.dE-pills dt { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
-.dE-pills dd { margin: 0; font-size: 16px; font-weight: 700; line-height: 1.3; }
-.dE-note { font-size: 14px; color: var(--muted); max-width: 34em; }
-.dE-intro { display: grid; gap: 14px; }
-.dE-intro .lead { font-size: 19px; font-weight: 600; color: var(--wald); max-width: 32em; }
-.dE-intro p { max-width: 34em; }
-.dE-out { background: var(--wald); color: #FFFFFF; padding-block: 44px 48px; display: grid; gap: 18px; }
-.dE-out h2 { font-size: clamp(28px, 7.6vw, 44px); }
-.dE-hint { font-size: 14px; font-weight: 600; color: #B7C9BF; flex: none; }
-.dE-cards { list-style: none; margin: 0; }
-.dE-cards li { width: 78%; max-width: 360px; min-height: 200px; background: #0B3D27; border: 1px solid #2A4A3C; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
-.dE-cards .n { font-size: 13px; font-weight: 700; letter-spacing: .12em; color: var(--helios); }
-.dE-cards p { font-size: 20px; font-weight: 700; line-height: 1.3; }
-.dE-adapt { background: var(--helios); color: var(--wald); border-radius: 22px; padding: 24px 22px; display: grid; gap: 10px; }
-.dE-adapt h2 { font-size: clamp(24px, 6.6vw, 34px); }
-.dE-adapt p { max-width: 34em; }
+/* Einheitliches Workshop-Layout: Hero mit Eckdaten und Button, Herausforderung, Ergebnisse, Anpassung */
+.wsL-hero { background: var(--wald); color: #FFFFFF; padding-block: 32px 36px; }
+.wsL-hero-grid { display: grid; gap: 24px; }
+.wsL-hero-text { display: grid; gap: 16px; align-content: start; }
+.wsL-hero h1 { font-size: clamp(34px, 9.6vw, 64px); hyphens: manual; overflow-wrap: break-word; }
+.wsL-hero .lead { font-size: 18px; color: #DCE6E0; max-width: 34em; }
+.wsL-facts { margin: 4px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.wsL-facts > div { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 10px; align-items: center; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); border-radius: 14px; padding: 10px 14px; min-width: 0; }
+.wsL-facts .ic { width: 22px; height: 22px; color: var(--helios); grid-row: span 2; }
+.wsL-facts dt { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #B9CBC1; }
+.wsL-facts dd { margin: 0; font-size: 16px; font-weight: 700; line-height: 1.25; overflow-wrap: break-word; }
+.wsL-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 6px; }
+.wsL-actions .btn { min-height: 52px; }
+.wsL-actions .wsL-link { color: #FFFFFF; font-weight: 700; font-size: 15px; text-underline-offset: 4px; }
+.wsL-img { border-radius: 22px; overflow: hidden; aspect-ratio: 4 / 3; background: #46645A; }
+.wsL-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.wsL-challenge { padding-block: 44px 4px; }
+.wsL-challenge p { border-left: 5px solid var(--helios); padding: 4px 0 4px 18px; font-size: clamp(20px, 5.4vw, 26px); font-weight: 700; line-height: 1.3; color: var(--wald); max-width: 30em; }
+.ic { width: 26px; height: 26px; display: block; }
+.wsL-ic { flex: none; width: 52px; height: 52px; border-radius: 16px; background: var(--helios); color: var(--wald); display: flex; align-items: center; justify-content: center; }
+.wsL-outcomes { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.wsL-outcomes li { display: flex; gap: 16px; align-items: flex-start; background: var(--paper); border: 2px solid var(--line); border-radius: 20px; padding: 18px; }
+.wsL-outcomes p { font-size: 17px; font-weight: 600; color: var(--wald); padding-top: 2px; }
+.wsL-adapt { display: flex; gap: 16px; align-items: flex-start; background: var(--wald-soft); color: var(--wald); border-radius: 22px; padding: 22px; }
+.wsL-adapt h2 { font-size: clamp(22px, 6vw, 30px); color: var(--wald); margin-bottom: 8px; }
+.wsL-adapt p { color: var(--muted); max-width: 40em; }
+.wsL-adapt p + p { margin-top: 8px; font-size: 15px; }
 @media (min-width: 900px) {
-  .dE-card { aspect-ratio: 21 / 9; max-height: none; }
-  .dE-hint { display: none; }
-  .dE-cards li { width: calc(33.333% - 8px); }
+  .wsL-hero { padding-block: 56px; }
+  .wsL-hero-grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); column-gap: 48px; align-items: center; }
+  .wsL-outcomes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .wsL-outcomes li { flex-direction: column; }
 }
-
 /* Lange Titel nicht abschneiden */
 h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 </style>
@@ -366,51 +368,59 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
   -->
 <nav aria-label="Back" class="backlink"><div class="wrap"><a href="en-fuehrungskompetenz-entwickeln.html">← Building leadership skills</a></div></nav>
 <!--DESIGN-START-->
-<!-- DESIGN E: App-Karten (Designvergleich; Inhalte unverändert) -->
-<section aria-labelledby="ws-titel" class="dE-hero">
-<div class="wrap">
-<div class="photo scrim dE-card">
-<img alt="" data-field="bild" src="img/ws-agile-leadership.jpg"/>
-<div class="dE-inner">
-<p class="kicker">Workshop</p>
-<h1 data-field="titel" id="ws-titel">Living agile leadership</h1>
-</div>
-</div>
-</div>
-</section>
-<section aria-labelledby="blick-titel" class="dE-facts">
-<div class="wrap">
-<h2 class="eyebrow" id="blick-titel">The workshop at a glance</h2>
-<dl aria-labelledby="blick-titel" class="dE-pills"><div><dt>Participants</dt><dd data-field="teilnehmende">6–10 people</dd></div><div><dt>Format</dt><dd data-field="format">In-house, on site</dd></div><div><dt>Duration</dt><dd data-field="dauer">4 days in two blocks, with a practice phase in between</dd></div><div data-optional="preis"><dt>Price</dt><dd data-field="preis">[Optional: price guide in € plus VAT]</dd></div></dl>
-<p class="dE-note">These are guide values, not fixed limits. Larger groups, for example, we split across several sessions.</p>
-</div>
-</section>
-<section aria-label="Description" class="ws-block" style="padding-top:20px">
-<div class="wrap dE-intro">
-<p class="lead" data-field="beschreibung">Agile teams need a different kind of leadership. Leaders are the linchpins who carry agile working into everyday practice.</p>
-<p data-field="herausforderung">Agile working often fails because of leadership. Leaders need their own understanding and concrete tools to lead agile teams confidently and without depending on outside consultants.</p>
-</div>
-</section>
-<section aria-labelledby="ergebnisse-titel" class="dE-out">
-<div class="wrap swipe-hint">
-<h2 id="ergebnisse-titel">What participants take away</h2>
-<span class="dE-hint">Swipe →</span>
-</div>
-<ul class="swipe dE-cards">
-<li><span class="n">1 / 3</span><p data-field="ergebnis1">Understand how Kanban, Scrum and agile values work and what role leadership plays in them.</p></li>
-<li><span class="n">2 / 3</span><p data-field="ergebnis2">Shape conditions that foster motivation and agility in the team.</p></li>
-<li><span class="n">3 / 3</span><p data-field="ergebnis3">An individual plan for developing your own team towards agility.</p></li>
-</ul>
-</section>
-<section aria-label="Adaptation" class="ws-block" style="padding-top:8px">
-<div class="wrap">
-<div class="dE-adapt">
-<h2>Adaptable to your needs</h2>
-<p>The workshop is a proven starting point. We adapt the content, duration and group size to your challenges and circumstances.</p>
-</div>
-</div>
-</section>
-<section aria-label="More workshops" class="ws-next">
+  <!-- Einheitliches Workshop-Layout: Hero mit Eckdaten und Button, Herausforderung, Ergebnisse, Anpassung -->
+  <section class="wsL-hero" aria-labelledby="ws-titel">
+    <div class="wrap wsL-hero-grid">
+      <div class="wsL-hero-text">
+        <p class="kicker">Workshop</p>
+        <h1 id="ws-titel" data-field="titel">Living agile leadership</h1>
+        <p class="lead" data-field="beschreibung">Agile teams need a different kind of leadership. Leaders are the linchpins who carry agile working into everyday practice.</p>
+        <dl class="wsL-facts" aria-label="Key facts">
+          <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3c2.1.7 3.5 2.8 3.5 5.7"/></svg><dt>Participants</dt><dd data-field="teilnehmende">6–10 people</dd></div>
+          <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><dt>Format</dt><dd data-field="format">In-house, on site</dd></div>
+          <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><dt>Duration</dt><dd data-field="dauer">4 days in two blocks, with a practice phase in between</dd></div>
+          <div data-optional="preis"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><dt>Price</dt><dd data-field="preis">[Optional: price guide in € plus VAT]</dd></div>
+        </dl>
+        <div class="wsL-actions">
+          <a class="btn btn-primary" href="en-erstgespraech.html">Enquire about this workshop</a>
+          <a class="wsL-link" href="#kalender">Is this workshop right for you?</a>
+        </div>
+      </div>
+      <div class="wsL-img"><img data-field="bild" src="img/ws-agile-leadership.jpg" alt=""></div>
+    </div>
+  </section>
+
+  <section class="wsL-challenge" aria-label="The challenge">
+    <div class="wrap">
+      <p data-field="herausforderung">Agile working often fails because of leadership. Leaders need their own understanding and concrete tools to lead agile teams confidently and without depending on outside consultants.</p>
+    </div>
+  </section>
+
+  <section class="ws-block" aria-labelledby="ergebnisse-titel">
+    <div class="wrap">
+      <h2 id="ergebnisse-titel">What participants take away</h2>
+      <ul class="wsL-outcomes">
+        <li><span class="wsL-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><p data-field="ergebnis1">Understand how Kanban, Scrum and agile values work and what role leadership plays in them.</p></li>
+        <li><span class="wsL-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><p data-field="ergebnis2">Shape conditions that foster motivation and agility in the team.</p></li>
+        <li><span class="wsL-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h11"/></svg></span><p data-field="ergebnis3">An individual plan for developing your own team towards agility.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ws-block" style="padding-top:8px" aria-labelledby="anpassung-titel">
+    <div class="wrap">
+      <div class="wsL-adapt">
+        <span class="wsL-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></span>
+        <div>
+          <h2 id="anpassung-titel">Adaptable to your needs</h2>
+          <p>The workshop is a proven starting point. We adapt the content, duration and group size to your challenges and circumstances.</p>
+          <p>These are guide values, not fixed limits. Larger groups, for example, we split across several sessions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="More workshops" class="ws-next">
 <div class="wrap">
 <a class="photo scrim next-card" href="en-workshop-effektive-meetings.html">
 <img alt="" src="img/ws-effektive-meetings.jpg"/>
