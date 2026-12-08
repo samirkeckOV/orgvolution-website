@@ -7,7 +7,7 @@
    ===== KONFIGURATION: IDs eintragen, leer lassen = Dienst wird nicht geladen ===== */
 var OV_CONSENT_CONFIG = {
   GTM_ID: "GTM-WVVZM7B3",             // Google Tag Manager, z. B. "GTM-XXXXXXX". Wenn gesetzt, laufen GA/Ads über den Tag Manager.
-  GA4_ID: "",               // Google Analytics 4, z. B. "G-XXXXXXXXXX" (nur ohne GTM_ID verwendet)
+  GA4_ID: "G-18QX55X751",             // Google Analytics 4, z. B. "G-XXXXXXXXXX" (nur ohne GTM_ID verwendet)
   ADS_ID: "AW-18442277865", // Google Ads (nur ohne GTM_ID verwendet)
   PRIVACY_URL_DE: "datenschutz.html",
   PRIVACY_URL_EN: "en-datenschutz.html",
