@@ -67,6 +67,8 @@ p { margin: 0; }
 .hero-text { padding-block: 24px 8px; display: grid; gap: 20px; }
 .hero-text .lead { font-size: 18px; max-width: 34em; }
 .hero-text .btn-ghost { justify-self: start; }
+/* Desktop: Einleitungstext unter dem Hero als zentrierte Spalte mit max. Breite */
+@media (min-width: 1024px) { .hero-text { justify-items: center; text-align: center; } .hero-text .lead { margin-inline: auto; max-width: 40em; } .hero-text .btn-ghost { justify-self: center; } }
 
 /* Swipe rows */
 .swipe { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-left: var(--gl); padding-right: var(--gr); scroll-padding-left: var(--gl); scrollbar-width: none; -webkit-overflow-scrolling: touch; }
