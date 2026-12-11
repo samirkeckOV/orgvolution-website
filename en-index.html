@@ -111,7 +111,18 @@ p { margin: 0; }
 .car-dots button:focus-visible { outline: 3px solid var(--helios); outline-offset: 0; border-radius: 6px; }
 .workshops .car-dots button::before { background: rgba(255,255,255,.35); }
 .workshops .car-dots button[aria-current="true"]::before { background: var(--helios); }
-.workshops 
+/* Swipe-Hinweis: breiterer Peek, Rand-Verlauf mit Chevron, einmaliger Nudge (nur wenn die Reihe scrollt) */
+@keyframes swipe-nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(7px); } }
+section.offers, section.workshops { position: relative; }
+.swipe-fade { position: absolute; right: 0; width: 56px; z-index: 4; pointer-events: none; display: grid; place-items: center; top: var(--fade-top, 0); height: var(--fade-h, 200px); background: linear-gradient(to left, rgba(255,255,255,.98) 15%, rgba(255,255,255,0)); }
+.swipe-fade[hidden] { display: none; }
+.swipe-fade svg { width: 30px; height: 30px; margin-left: 14px; color: var(--wald); animation: swipe-nudge 1.4s ease-in-out infinite; }
+.workshops .swipe-fade { background: linear-gradient(to left, rgba(5,45,28,.98) 15%, rgba(5,45,28,0)); }
+.workshops .swipe-fade svg { color: var(--helios); }
+@media (max-width: 899px) { .offer-card { width: 78%; } .ws-card { width: 58%; } }
+@media (min-width: 900px) { .swipe-fade { display: none; } }
+@media (prefers-reduced-motion: reduce) { .swipe-fade svg { animation: none; } }
+
 /* Logos */
 .logos { padding-block: 40px 56px; }
 .logos .wrap { display: grid; gap: 16px; padding-bottom: 16px; }
@@ -522,6 +533,47 @@ footer a { color: #DCE6E0; }
     window.addEventListener('resize', update);
     window.addEventListener('load', update);
     update();
+  });
+})();
+</script>
+<script>
+(function () {
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('section.offers, section.workshops').forEach(function (sec) {
+    var sw = sec.querySelector('.swipe');
+    if (!sw) return;
+    var f = document.createElement('div');
+    f.className = 'swipe-fade';
+    f.setAttribute('aria-hidden', 'true');
+    f.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>';
+    sec.appendChild(f);
+    function pos() {
+      var s = sw.getBoundingClientRect(), r = sec.getBoundingClientRect();
+      var img = sw.querySelector('img, .ws-img');
+      var h = img ? img.getBoundingClientRect().height : sw.firstElementChild.getBoundingClientRect().height;
+      f.style.setProperty('--fade-top', (s.top - r.top) + 'px');
+      f.style.setProperty('--fade-h', h + 'px');
+      var max = sw.scrollWidth - sw.clientWidth;
+      f.hidden = max < 8 || sw.scrollLeft >= max - 4;
+    }
+    sw.addEventListener('scroll', pos, { passive: true });
+    window.addEventListener('resize', pos);
+    window.addEventListener('load', pos);
+    pos();
+    if (!reduce && 'IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (e) {
+        if (!e[0].isIntersecting) return;
+        io.disconnect();
+        setTimeout(function () {
+          if (sw.scrollLeft > 0 || sw.scrollWidth - sw.clientWidth < 8) return;
+          var t = 0, id = setInterval(function () {
+            t++; sw.scrollLeft = Math.sin(t / 20 * Math.PI) * 40;
+            if (t >= 20) { clearInterval(id); sw.scrollLeft = 0; }
+          }, 16);
+        }, 500);
+      }, { threshold: .6 });
+      io.observe(sw);
+    }
   });
 })();
 </script>
