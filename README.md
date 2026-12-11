@@ -28,3 +28,8 @@ Vor dem Livegang
   ueber-uns-team-2.html, ueber-uns-team-3.html (und die Variantenleisten auf den Hauptseiten)
 - workshop-vorlage.html ist eine Vorlage, nicht verlinkt.
 - Schrift (Quicksand) wird von Google Fonts geladen.
+
+## Gemeinsame Dateien (CSS, Header, Footer)
+
+- `css/fonts.css`, `css/base.css`, `css/chrome.css`: gemeinsame Styles (vorher in jeder Seite inline). Startseite (`index.html`, `en-index.html`) hat ein eigenes Basis-Layout und lädt `base.css` nicht.
+- `partials/` + `tools/build.py`: Header und Footer stehen nur noch einmal je Sprache in `partials/`. Nach einer Änderung dort `python3 tools/build.py` ausführen und die geänderten Seiten committen (`--check` prüft, ob alles aktuell ist). Seitenspezifisches (aktiver Menüpunkt, Sprachwechsel-Link) steht in `tools/pages.json`.

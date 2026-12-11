@@ -1,0 +1,492 @@
+{
+ "arbeitsweise-1.html": {
+  "active": "arbeitsweise-1.html",
+  "lang_href": "en-arbeitsweise-1.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "arbeitsweisen-und-verantwortung.html": {
+  "active": "fuehrungskraefte-entwickeln.html",
+  "lang_href": "en-arbeitsweisen-und-verantwortung.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "datenschutz.html": {
+  "active": null,
+  "lang_href": "en-datenschutz.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "en-arbeitsweise-1.html": {
+  "active": "en-arbeitsweise-1.html",
+  "lang_href": "arbeitsweise-1.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-arbeitsweisen-und-verantwortung.html": {
+  "active": "en-fuehrungskraefte-entwickeln.html",
+  "lang_href": "arbeitsweisen-und-verantwortung.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-datenschutz.html": {
+  "active": null,
+  "lang_href": "datenschutz.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-erstgespraech.html": {
+  "active": null,
+  "lang_href": "erstgespraech.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "#kalender"
+ },
+ "en-event-moderation-intensive.html": {
+  "active": null,
+  "lang_href": "event-moderation-intensive.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-events.html": {
+  "active": null,
+  "lang_href": "events.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-fuehrungskompetenz-entwickeln.html": {
+  "active": "en-fuehrungskompetenz-entwickeln.html",
+  "lang_href": "fuehrungskompetenz-entwickeln.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-fuehrungskraefte-entwickeln-sprungleiste.html": {
+  "active": "en-fuehrungskraefte-entwickeln.html",
+  "lang_href": "fuehrungskraefte-entwickeln-sprungleiste.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-fuehrungskraefte-entwickeln-umschalter.html": {
+  "active": "en-fuehrungskraefte-entwickeln.html",
+  "lang_href": "fuehrungskraefte-entwickeln-umschalter.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-fuehrungskraefte-entwickeln.html": {
+  "active": "en-fuehrungskraefte-entwickeln.html",
+  "lang_href": "fuehrungskraefte-entwickeln.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-impressum.html": {
+  "active": null,
+  "lang_href": "impressum.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-index.html": {
+  "active": null,
+  "lang_href": "index.html",
+  "logo_href": "#start",
+  "logo": "anim",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-individuelles-coaching.html": {
+  "active": "en-fuehrungskraefte-entwickeln.html",
+  "lang_href": "individuelles-coaching.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-leadership-programme.html": {
+  "active": "en-fuehrungskraefte-entwickeln.html",
+  "lang_href": "leadership-programme.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-learn-and-connect.html": {
+  "active": null,
+  "lang_href": "learn-and-connect.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-organisationen-entwickeln.html": {
+  "active": "en-fuehrungskraefte-entwickeln.html",
+  "lang_href": "organisationen-entwickeln.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-perspektive-artikel-1.html": {
+  "active": "en-perspektiven.html",
+  "lang_href": "perspektive-artikel-1.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-perspektive-artikel-2.html": {
+  "active": "en-perspektiven.html",
+  "lang_href": "perspektive-artikel-2.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-perspektive-artikel-3.html": {
+  "active": "en-perspektiven.html",
+  "lang_href": "perspektive-artikel-3.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-perspektive-artikel-4.html": {
+  "active": "en-perspektiven.html",
+  "lang_href": "perspektive-artikel-4.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-perspektive-artikel-5.html": {
+  "active": "en-perspektiven.html",
+  "lang_href": "perspektive-artikel-5.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-perspektive-video-1.html": {
+  "active": "en-perspektiven.html",
+  "lang_href": "perspektive-video-1.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-perspektive-video-2.html": {
+  "active": "en-perspektiven.html",
+  "lang_href": "perspektive-video-2.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-perspektiven.html": {
+  "active": "en-perspektiven.html",
+  "lang_href": "perspektiven.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-strategie-und-ausrichtung.html": {
+  "active": "en-fuehrungskraefte-entwickeln.html",
+  "lang_href": "strategie-und-ausrichtung.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-teilnahmebedingungen.html": {
+  "active": null,
+  "lang_href": "teilnahmebedingungen.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-ueber-uns-team-2.html": {
+  "active": "en-ueber-uns.html",
+  "lang_href": "ueber-uns-team-2.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-ueber-uns-team-3.html": {
+  "active": "en-ueber-uns.html",
+  "lang_href": "ueber-uns-team-3.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-ueber-uns.html": {
+  "active": "en-ueber-uns.html",
+  "lang_href": "ueber-uns.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-workshop-agile-leadership.html": {
+  "active": "en-fuehrungskompetenz-entwickeln.html",
+  "lang_href": "workshop-agile-leadership.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-workshop-effektive-meetings.html": {
+  "active": "en-fuehrungskompetenz-entwickeln.html",
+  "lang_href": "workshop-effektive-meetings.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-workshop-high-performance-teams.html": {
+  "active": "en-fuehrungskompetenz-entwickeln.html",
+  "lang_href": "workshop-high-performance-teams.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-workshop-moderationskompetenz.html": {
+  "active": "en-fuehrungskompetenz-entwickeln.html",
+  "lang_href": "workshop-moderationskompetenz.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-workshop-schwierige-gespraeche-feedback.html": {
+  "active": "en-fuehrungskompetenz-entwickeln.html",
+  "lang_href": "workshop-schwierige-gespraeche-feedback.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "en-workshop-vorlage.html": {
+  "active": "en-fuehrungskompetenz-entwickeln.html",
+  "lang_href": "workshop-vorlage.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
+ },
+ "erstgespraech.html": {
+  "active": null,
+  "lang_href": "en-erstgespraech.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "#kalender"
+ },
+ "event-moderation-intensive.html": {
+  "active": null,
+  "lang_href": "en-event-moderation-intensive.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "events.html": {
+  "active": null,
+  "lang_href": "en-events.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "fuehrungskompetenz-entwickeln.html": {
+  "active": "fuehrungskompetenz-entwickeln.html",
+  "lang_href": "en-fuehrungskompetenz-entwickeln.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "fuehrungskraefte-entwickeln-sprungleiste.html": {
+  "active": "fuehrungskraefte-entwickeln.html",
+  "lang_href": "en-fuehrungskraefte-entwickeln-sprungleiste.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "fuehrungskraefte-entwickeln-umschalter.html": {
+  "active": "fuehrungskraefte-entwickeln.html",
+  "lang_href": "en-fuehrungskraefte-entwickeln-umschalter.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "fuehrungskraefte-entwickeln.html": {
+  "active": "fuehrungskraefte-entwickeln.html",
+  "lang_href": "en-fuehrungskraefte-entwickeln.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "impressum.html": {
+  "active": null,
+  "lang_href": "en-impressum.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "index.html": {
+  "active": null,
+  "lang_href": "en-index.html",
+  "logo_href": "#start",
+  "logo": "anim",
+  "cta_href": "erstgespraech.html"
+ },
+ "individuelles-coaching.html": {
+  "active": "fuehrungskraefte-entwickeln.html",
+  "lang_href": "en-individuelles-coaching.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "leadership-programme.html": {
+  "active": "fuehrungskraefte-entwickeln.html",
+  "lang_href": "en-leadership-programme.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "learn-and-connect.html": {
+  "active": null,
+  "lang_href": "en-learn-and-connect.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "organisationen-entwickeln.html": {
+  "active": "fuehrungskraefte-entwickeln.html",
+  "lang_href": "en-organisationen-entwickeln.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "perspektive-artikel-1.html": {
+  "active": "perspektiven.html",
+  "lang_href": "en-perspektive-artikel-1.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "perspektive-artikel-2.html": {
+  "active": "perspektiven.html",
+  "lang_href": "en-perspektive-artikel-2.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "perspektive-artikel-3.html": {
+  "active": "perspektiven.html",
+  "lang_href": "en-perspektive-artikel-3.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "perspektive-artikel-4.html": {
+  "active": "perspektiven.html",
+  "lang_href": "en-perspektive-artikel-4.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "perspektive-artikel-5.html": {
+  "active": "perspektiven.html",
+  "lang_href": "en-perspektive-artikel-5.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "perspektive-video-1.html": {
+  "active": "perspektiven.html",
+  "lang_href": "en-perspektive-video-1.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "perspektive-video-2.html": {
+  "active": "perspektiven.html",
+  "lang_href": "en-perspektive-video-2.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "perspektiven.html": {
+  "active": "perspektiven.html",
+  "lang_href": "en-perspektiven.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "strategie-und-ausrichtung.html": {
+  "active": "fuehrungskraefte-entwickeln.html",
+  "lang_href": "en-strategie-und-ausrichtung.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "teilnahmebedingungen.html": {
+  "active": null,
+  "lang_href": "en-teilnahmebedingungen.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "ueber-uns-team-2.html": {
+  "active": "ueber-uns.html",
+  "lang_href": "en-ueber-uns-team-2.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "ueber-uns-team-3.html": {
+  "active": "ueber-uns.html",
+  "lang_href": "en-ueber-uns-team-3.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "ueber-uns.html": {
+  "active": "ueber-uns.html",
+  "lang_href": "en-ueber-uns.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "workshop-agile-leadership.html": {
+  "active": "fuehrungskompetenz-entwickeln.html",
+  "lang_href": "en-workshop-agile-leadership.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "workshop-effektive-meetings.html": {
+  "active": "fuehrungskompetenz-entwickeln.html",
+  "lang_href": "en-workshop-effektive-meetings.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "workshop-high-performance-teams.html": {
+  "active": "fuehrungskompetenz-entwickeln.html",
+  "lang_href": "en-workshop-high-performance-teams.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "workshop-moderationskompetenz.html": {
+  "active": "fuehrungskompetenz-entwickeln.html",
+  "lang_href": "en-workshop-moderationskompetenz.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "workshop-schwierige-gespraeche-feedback.html": {
+  "active": "fuehrungskompetenz-entwickeln.html",
+  "lang_href": "en-workshop-schwierige-gespraeche-feedback.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "workshop-vorlage.html": {
+  "active": "fuehrungskompetenz-entwickeln.html",
+  "lang_href": "en-workshop-vorlage.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ }
+}
