@@ -69,20 +69,6 @@
   "logo": "svg",
   "cta_href": "en-erstgespraech.html"
  },
- "en-fuehrungskraefte-entwickeln-sprungleiste.html": {
-  "active": "en-fuehrungskraefte-entwickeln.html",
-  "lang_href": "fuehrungskraefte-entwickeln-sprungleiste.html",
-  "logo_href": "en-index.html",
-  "logo": "svg",
-  "cta_href": "en-erstgespraech.html"
- },
- "en-fuehrungskraefte-entwickeln-umschalter.html": {
-  "active": "en-fuehrungskraefte-entwickeln.html",
-  "lang_href": "fuehrungskraefte-entwickeln-umschalter.html",
-  "logo_href": "en-index.html",
-  "logo": "svg",
-  "cta_href": "en-erstgespraech.html"
- },
  "en-fuehrungskraefte-entwickeln.html": {
   "active": "en-fuehrungskraefte-entwickeln.html",
   "lang_href": "fuehrungskraefte-entwickeln.html",
@@ -289,20 +275,6 @@
  "fuehrungskompetenz-entwickeln.html": {
   "active": "fuehrungskompetenz-entwickeln.html",
   "lang_href": "en-fuehrungskompetenz-entwickeln.html",
-  "logo_href": "index.html",
-  "logo": "svg",
-  "cta_href": "erstgespraech.html"
- },
- "fuehrungskraefte-entwickeln-sprungleiste.html": {
-  "active": "fuehrungskraefte-entwickeln.html",
-  "lang_href": "en-fuehrungskraefte-entwickeln-sprungleiste.html",
-  "logo_href": "index.html",
-  "logo": "svg",
-  "cta_href": "erstgespraech.html"
- },
- "fuehrungskraefte-entwickeln-umschalter.html": {
-  "active": "fuehrungskraefte-entwickeln.html",
-  "lang_href": "en-fuehrungskraefte-entwickeln-umschalter.html",
   "logo_href": "index.html",
   "logo": "svg",
   "cta_href": "erstgespraech.html"

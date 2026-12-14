@@ -36,12 +36,24 @@ img { max-width: 100%; }
   .offer-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
 }
 
-.variant-bar { background: #F1F4F2; border-bottom: 1px solid var(--line); }
-.variant-bar .wrap { display: flex; align-items: center; gap: 8px; overflow-x: auto; padding-block: 8px; scrollbar-width: none; }
-.variant-bar .wrap::-webkit-scrollbar { display: none; }
-.variant-bar span { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); flex: none; }
-.variant-bar a { flex: none; font-size: 14px; font-weight: 600; text-decoration: none; color: var(--wald); padding: 6px 12px; border-radius: 999px; border: 1px solid #B7C9BF; }
-.variant-bar a[aria-current="page"] { background: var(--wald); color: #FFFFFF; border-color: var(--wald); }
+/* Mobil: Angebotskarten als Karussell mit Pfeil und Punkten */
+.offer-swipe .car-dots, .offer-swipe .swipe-fade { display: none; }
+@media (max-width: 899px) {
+  .offer-swipe { position: relative; padding-bottom: 40px; }
+  .offer-cards.swipe { display: flex; gap: 12px; padding-bottom: 8px; }
+  .offer-cards.swipe > .offer-block { width: 78%; }
+  .offer-swipe .car-dots { display: flex; justify-content: center; align-items: center; gap: 2px; padding-top: 4px; }
+  .car-dots button { width: 24px; height: 24px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+  .car-dots button::before { content: ""; width: 8px; height: 8px; border-radius: 99px; background: rgba(5,45,28,.25); transition: background .2s; }
+  .car-dots button[aria-current="true"]::before { background: var(--helios); }
+  .car-dots button:focus-visible { outline: 3px solid var(--helios); border-radius: 6px; }
+  /* Spalte so hoch wie die Karten, damit der Pfeil beim Scrollen mitläuft; Verlauf nur auf dem Foto */
+  .offer-swipe .swipe-fade { display: flex; flex-direction: column; align-items: center; position: absolute; right: 0; width: 64px; top: var(--fade-top, 8px); bottom: 80px; z-index: 4; pointer-events: none; }
+  .offer-swipe .swipe-fade::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: var(--fade-h, 200px); background: linear-gradient(to left, rgba(5,45,28,.92) 10%, rgba(5,45,28,0)); }
+  .swipe-fade svg { position: sticky; top: 48vh; flex: none; box-sizing: border-box; width: 44px; height: 44px; padding: 8px; margin: 68px 0 0 4px; border-radius: 999px; background: var(--wald); color: var(--helios); animation: swipe-nudge 1.4s ease-in-out infinite; }
+}
+@keyframes swipe-nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(7px); } }
+@media (prefers-reduced-motion: reduce) { .swipe-fade svg { animation: none; } }
 </style>
 <link rel="stylesheet" href="css/chrome.css">
 
@@ -92,7 +104,6 @@ img { max-width: 100%; }
 <!-- @end:header -->
 
 <main id="start">
-  <nav class="variant-bar" aria-label="Layout-Varianten zum Vergleich"><div class="wrap"><span>Entwurf · Variante</span><a href="fuehrungskraefte-entwickeln.html" aria-current="page">1 Karten</a><a href="fuehrungskraefte-entwickeln-umschalter.html">2 Umschalter</a><a href="fuehrungskraefte-entwickeln-sprungleiste.html">3 Sprungleiste</a></div></nav>
   <section class="hero sub-hero" aria-labelledby="einstieg-titel">
     <div class="photo scrim hero-photo">
       <img src="img/fuehrung-kraefte.jpg" alt="" style="object-position:60% 40%">
@@ -107,7 +118,8 @@ img { max-width: 100%; }
     </div>
   </section>
 
-  <div class="wrap offer-cards">
+  <section class="offer-swipe" aria-label="Angebote">
+  <div class="wrap offer-cards swipe">
     <section class="offer-block" id="coaching" aria-labelledby="coaching-titel">
       <div class="photo scrim offer-photo">
         <img src="img/individuelles-coaching-gespraech.jpg" alt="" style="object-position:50% 35%">
@@ -142,6 +154,7 @@ img { max-width: 100%; }
       </div>
     </section>
   </div>
+  </section>
 
   <section class="crosslink" aria-labelledby="erfahrung-titel">
     <div class="wrap">
@@ -186,6 +199,44 @@ img { max-width: 100%; }
   }
   btn.addEventListener('click', function () { setOpen(nav.hidden); });
   nav.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+})();
+</script>
+<script>
+(function () {
+  var sec = document.querySelector('.offer-swipe'), sw = sec && sec.querySelector('.swipe');
+  if (!sw) return;
+  var cards = [].slice.call(sw.children), n = cards.length;
+  var dots = document.createElement('div');
+  dots.className = 'car-dots';
+  var btns = cards.map(function (c, k) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Karte ' + (k + 1) + ' / ' + n);
+    b.addEventListener('click', function () {
+      sw.scrollTo({ left: (sw.scrollWidth - sw.clientWidth) * k / (n - 1), behavior: 'smooth' });
+    });
+    dots.appendChild(b);
+    return b;
+  });
+  sw.insertAdjacentElement('afterend', dots);
+  var fade = document.createElement('div');
+  fade.className = 'swipe-fade';
+  fade.setAttribute('aria-hidden', 'true');
+  fade.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>';
+  sec.appendChild(fade);
+  function update() {
+    var max = sw.scrollWidth - sw.clientWidth;
+    var k = max > 8 ? Math.round(sw.scrollLeft / max * (n - 1)) : 0;
+    btns.forEach(function (b, i) { if (i === k) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+    var photo = sw.querySelector('img').getBoundingClientRect();
+    fade.style.setProperty('--fade-top', (photo.top - sec.getBoundingClientRect().top) + 'px');
+    fade.style.setProperty('--fade-h', photo.height + 'px');
+    fade.hidden = max < 8 || sw.scrollLeft > max - 8;
+  }
+  sw.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  window.addEventListener('load', update);
+  update();
 })();
 </script>
 </body>
