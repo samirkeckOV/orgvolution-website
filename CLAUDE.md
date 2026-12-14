@@ -4,9 +4,11 @@
 This site (orgvolution.org) will replace https://orgvolution.de/. Change this repository only; use orgvolution.de as reference.
 
 ## Structure
-- Static HTML, no build step. Open the files directly in a browser.
+- Static HTML; the generated pages are committed, so hosting needs no build. Open the files directly in a browser.
 - German: `<page>.html`. English: `en-<page>.html`. Always change both in the same PR.
-- CSS is inline in each page's `<style>` blocks. There is no shared stylesheet, so a global style change must be applied to every affected page.
+- Shared styles: `css/fonts.css`, `css/base.css`, `css/chrome.css` (the home pages don't load `base.css`). Page-specific styles stay inline.
+- Header and footer: edit only in `partials/`, then run `python3 tools/build.py` and commit the changed pages. `--check` verifies they are current.
+- Per-page values (active menu item, language link, logo) are in `tools/pages.json`.
 - `js/consent.js`: cookie banner and Google tags. Google services load only after consent.
 - `img/` pictures (`team/`, `logos/`, `kunden/`, `articles/`, `events/`, `videos/`, `stations/`), `fonts/` Quicksand (self-hosted).
 - `workshop-vorlage.html` is an unlinked template. `*-umschalter`, `*-sprungleiste`, `ueber-uns-team-2/3` are variants to remove before go-live.
@@ -31,7 +33,6 @@ This site (orgvolution.org) will replace https://orgvolution.de/. Change this re
 
 ## Working efficiently
 - Search first (`grep -n`), then read only the matching lines. Never load all pages.
-- Pages are about 50 KB, more than half of it CSS.
 
 ## Workflow
 - Backlog: Trello board "Website Redesign".
