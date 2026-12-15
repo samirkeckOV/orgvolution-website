@@ -24,8 +24,7 @@ Offene Platzhalter
 - Mockup-Whitepaper in Perspektiven (Datenblock PERSPEKTIVEN in perspektiven.html)
 
 Vor dem Livegang
-- Variantenseiten entfernen: fuehrungskraefte-entwickeln-umschalter.html, fuehrungskraefte-entwickeln-sprungleiste.html,
-  ueber-uns-team-2.html, ueber-uns-team-3.html (und die Variantenleisten auf den Hauptseiten)
+- Variantenseiten entfernen: ueber-uns-team-2.html, ueber-uns-team-3.html (und die Variantenleisten auf den Hauptseiten)
 - workshop-vorlage.html ist eine Vorlage, nicht verlinkt.
 - Schrift (Quicksand) wird von Google Fonts geladen.
 
