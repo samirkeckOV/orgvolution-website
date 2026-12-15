@@ -188,20 +188,6 @@
   "logo": "svg",
   "cta_href": "en-erstgespraech.html"
  },
- "en-ueber-uns-team-2.html": {
-  "active": "en-ueber-uns.html",
-  "lang_href": "ueber-uns-team-2.html",
-  "logo_href": "en-index.html",
-  "logo": "svg",
-  "cta_href": "en-erstgespraech.html"
- },
- "en-ueber-uns-team-3.html": {
-  "active": "en-ueber-uns.html",
-  "lang_href": "ueber-uns-team-3.html",
-  "logo_href": "en-index.html",
-  "logo": "svg",
-  "cta_href": "en-erstgespraech.html"
- },
  "en-ueber-uns.html": {
   "active": "en-ueber-uns.html",
   "lang_href": "ueber-uns.html",
@@ -394,20 +380,6 @@
  "teilnahmebedingungen.html": {
   "active": null,
   "lang_href": "en-teilnahmebedingungen.html",
-  "logo_href": "index.html",
-  "logo": "svg",
-  "cta_href": "erstgespraech.html"
- },
- "ueber-uns-team-2.html": {
-  "active": "ueber-uns.html",
-  "lang_href": "en-ueber-uns-team-2.html",
-  "logo_href": "index.html",
-  "logo": "svg",
-  "cta_href": "erstgespraech.html"
- },
- "ueber-uns-team-3.html": {
-  "active": "ueber-uns.html",
-  "lang_href": "en-ueber-uns-team-3.html",
   "logo_href": "index.html",
   "logo": "svg",
   "cta_href": "erstgespraech.html"
