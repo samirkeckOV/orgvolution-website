@@ -11,7 +11,7 @@ This site (orgvolution.org) will replace https://orgvolution.de/. Change this re
 - Per-page values (active menu item, language link, logo) are in `tools/pages.json`.
 - `js/consent.js`: cookie banner and Google tags. Google services load only after consent.
 - `img/` pictures (`team/`, `logos/`, `kunden/`, `articles/`, `events/`, `videos/`, `stations/`), `fonts/` Quicksand (self-hosted).
-- `workshop-vorlage.html` is an unlinked template. `ueber-uns-team-2/3` are variants to remove before go-live.
+- `workshop-vorlage.html` is an unlinked template.
 
 ## Design
 - Source of truth: Drive folder "Logo und Design"
