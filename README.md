@@ -22,7 +22,7 @@ Offene Platzhalter
 - Event-Daten, Ergebnis im Fallbeispiel Green Fusion
 - Stations-Logos aller Personen außer Samir Keck, Teamrollen prüfen
 - Mockup-Whitepaper in Perspektiven (Datenblock PERSPEKTIVEN in perspektiven.html)
-- Learn & Connect MCI (event-learn-and-connect-mci.html + en-): Beschreibungstext, Bannerbild, ÖPNV/Parken
+- Learn & Connect MCI (event-learn-and-connect-mci.html + en-): Bannerbild
 - Anmeldung per mailto, ggf. später durch Formular (z. B. Tally) ersetzen
 
 Vor dem Livegang
