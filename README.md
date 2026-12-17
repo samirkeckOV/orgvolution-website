@@ -20,6 +20,7 @@ Offene Platzhalter
 - Impressum: Rechtsgrundlagen (TMG/RStV) auf DDG/MStV aktualisieren
 - Kundenstimmen Purpose, Ziele, Metrics auf "Strategie und Ausrichtung" (Block KUNDENSTIMMEN am Ende der Datei)
 - Event-Daten, Ergebnis im Fallbeispiel Green Fusion
+- Learn & Connect MCI: Anmeldung läuft vorerst per mailto (event-learn-and-connect-mci.html, DE + EN), später ggf. durch Formular (z. B. Tally) ersetzen; Bannerbild ist das allgemeine Learn-&-Connect-Foto
 - Stations-Logos aller Personen außer Samir Keck, Teamrollen prüfen
 - Mockup-Whitepaper in Perspektiven (Datenblock PERSPEKTIVEN in perspektiven.html)
 
