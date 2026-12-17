@@ -30,6 +30,7 @@ This site (orgvolution.org) will replace https://orgvolution.de/. Change this re
 - Prefer the most recent pictures. Use older ones only if none of the recent set fits.
 - Never hotlink Drive. Copy the picture into `img/`, resize and compress it, use a lowercase hyphenated file name.
 - Add `alt` text in the page's language.
+- When exchanging a picture, replace it everywhere it is used, not only on the page named. `git grep` the old file name across all `*.html` (DE and `en-` twins, home page cards, workshop previews and overview tiles) before editing, and list the places changed in the PR.
 
 ## Working efficiently
 - Search first (`grep -n`), then read only the matching lines. Never load all pages.
