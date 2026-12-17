@@ -432,5 +432,19 @@
   "logo_href": "index.html",
   "logo": "svg",
   "cta_href": "erstgespraech.html"
+ },
+ "event-learn-and-connect-mci.html": {
+  "active": null,
+  "lang_href": "en-event-learn-and-connect-mci.html",
+  "logo_href": "index.html",
+  "logo": "svg",
+  "cta_href": "erstgespraech.html"
+ },
+ "en-event-learn-and-connect-mci.html": {
+  "active": null,
+  "lang_href": "event-learn-and-connect-mci.html",
+  "logo_href": "en-index.html",
+  "logo": "svg",
+  "cta_href": "en-erstgespraech.html"
  }
 }
