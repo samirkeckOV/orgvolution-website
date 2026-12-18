@@ -7,7 +7,7 @@
   "cta_href": "erstgespraech.html"
  },
  "arbeitsweisen-und-verantwortung.html": {
-  "active": "fuehrungskraefte-entwickeln.html",
+  "active": "organisationen-entwickeln.html",
   "lang_href": "en-arbeitsweisen-und-verantwortung.html",
   "logo_href": "index.html",
   "logo": "svg",
@@ -28,7 +28,7 @@
   "cta_href": "en-erstgespraech.html"
  },
  "en-arbeitsweisen-und-verantwortung.html": {
-  "active": "en-fuehrungskraefte-entwickeln.html",
+  "active": "en-organisationen-entwickeln.html",
   "lang_href": "arbeitsweisen-und-verantwortung.html",
   "logo_href": "en-index.html",
   "logo": "svg",
@@ -49,14 +49,14 @@
   "cta_href": "#kalender"
  },
  "en-event-moderation-intensive.html": {
-  "active": null,
+  "active": "en-events.html",
   "lang_href": "event-moderation-intensive.html",
   "logo_href": "en-index.html",
   "logo": "svg",
   "cta_href": "en-erstgespraech.html"
  },
  "en-events.html": {
-  "active": null,
+  "active": "en-events.html",
   "lang_href": "events.html",
   "logo_href": "en-index.html",
   "logo": "svg",
@@ -105,14 +105,14 @@
   "cta_href": "en-erstgespraech.html"
  },
  "en-learn-and-connect.html": {
-  "active": null,
+  "active": "en-events.html",
   "lang_href": "learn-and-connect.html",
   "logo_href": "en-index.html",
   "logo": "svg",
   "cta_href": "en-erstgespraech.html"
  },
  "en-organisationen-entwickeln.html": {
-  "active": "en-fuehrungskraefte-entwickeln.html",
+  "active": "en-organisationen-entwickeln.html",
   "lang_href": "organisationen-entwickeln.html",
   "logo_href": "en-index.html",
   "logo": "svg",
@@ -175,7 +175,7 @@
   "cta_href": "en-erstgespraech.html"
  },
  "en-strategie-und-ausrichtung.html": {
-  "active": "en-fuehrungskraefte-entwickeln.html",
+  "active": "en-organisationen-entwickeln.html",
   "lang_href": "strategie-und-ausrichtung.html",
   "logo_href": "en-index.html",
   "logo": "svg",
@@ -245,14 +245,14 @@
   "cta_href": "#kalender"
  },
  "event-moderation-intensive.html": {
-  "active": null,
+  "active": "events.html",
   "lang_href": "en-event-moderation-intensive.html",
   "logo_href": "index.html",
   "logo": "svg",
   "cta_href": "erstgespraech.html"
  },
  "events.html": {
-  "active": null,
+  "active": "events.html",
   "lang_href": "en-events.html",
   "logo_href": "index.html",
   "logo": "svg",
@@ -301,14 +301,14 @@
   "cta_href": "erstgespraech.html"
  },
  "learn-and-connect.html": {
-  "active": null,
+  "active": "events.html",
   "lang_href": "en-learn-and-connect.html",
   "logo_href": "index.html",
   "logo": "svg",
   "cta_href": "erstgespraech.html"
  },
  "organisationen-entwickeln.html": {
-  "active": "fuehrungskraefte-entwickeln.html",
+  "active": "organisationen-entwickeln.html",
   "lang_href": "en-organisationen-entwickeln.html",
   "logo_href": "index.html",
   "logo": "svg",
@@ -371,7 +371,7 @@
   "cta_href": "erstgespraech.html"
  },
  "strategie-und-ausrichtung.html": {
-  "active": "fuehrungskraefte-entwickeln.html",
+  "active": "organisationen-entwickeln.html",
   "lang_href": "en-strategie-und-ausrichtung.html",
   "logo_href": "index.html",
   "logo": "svg",
@@ -434,14 +434,14 @@
   "cta_href": "erstgespraech.html"
  },
  "event-learn-and-connect-mci.html": {
-  "active": null,
+  "active": "events.html",
   "lang_href": "en-event-learn-and-connect-mci.html",
   "logo_href": "index.html",
   "logo": "svg",
   "cta_href": "erstgespraech.html"
  },
  "en-event-learn-and-connect-mci.html": {
-  "active": null,
+  "active": "en-events.html",
   "lang_href": "event-learn-and-connect-mci.html",
   "logo_href": "en-index.html",
   "logo": "svg",
