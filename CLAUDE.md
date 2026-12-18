@@ -8,6 +8,7 @@ This site (orgvolution.org) will replace https://orgvolution.de/. Change this re
 - German: `<page>.html`. English: `en-<page>.html`. Always change both in the same PR.
 - Shared styles: `css/fonts.css`, `css/base.css`, `css/chrome.css` (the home pages don't load `base.css`). Page-specific styles stay inline.
 - Header and footer: edit only in `partials/`, then run `python3 tools/build.py` and commit the changed pages. `--check` verifies they are current.
+- After changing `css/chrome.css` or `js/nav.js`, also run `python3 tools/build.py`: it updates the `?v=` number on their links so browsers drop the cached copy.
 - Per-page values (active menu item, language link, logo) are in `tools/pages.json`.
 - `js/consent.js`: cookie banner and Google tags. Google services load only after consent.
 - `img/` pictures (`team/`, `logos/`, `kunden/`, `articles/`, `events/`, `videos/`, `stations/`), `fonts/` Quicksand (self-hosted).

@@ -15,7 +15,7 @@ Aufruf:  python3 tools/build.py          (schreibt die Seiten neu)
 Neue Seite: Datei anlegen mit <!-- @include:header --><!-- @end:header --> bzw. footer
 und einen Eintrag in tools/pages.json ergänzen.
 """
-import json, pathlib, re, sys
+import hashlib, json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGES = json.loads((ROOT / "tools/pages.json").read_text(encoding="utf-8"))
@@ -33,6 +33,16 @@ def render_header(lang, cfg):
 def block(name, body):
     return f"<!-- @include:{name} -->\n{body}\n<!-- @end:{name} -->"
 
+# Dateien, deren Links eine Versionsnummer (Prüfsumme) bekommen, damit Browser nach
+# einer Änderung nicht die alte Kopie aus dem Cache mit neuem HTML mischen.
+VERSIONED = ("css/chrome.css", "js/nav.js")
+
+def add_versions(s):
+    for f in VERSIONED:
+        v = hashlib.sha256((ROOT / f).read_bytes()).hexdigest()[:8]
+        s = re.sub(rf'"{re.escape(f)}(\?v=\w+)?"', f'"{f}?v={v}"', s)
+    return s
+
 def build(name, cfg):
     lang = "en" if name.startswith("en-") else "de"
     s = (ROOT / name).read_text(encoding="utf-8")
@@ -41,7 +51,7 @@ def build(name, cfg):
         if not pat.search(s):
             raise SystemExit(f"{name}: Marker @include:{key} fehlt")
         s = pat.sub(lambda m: block(key, body), s, count=1)
-    return s
+    return add_versions(s)
 
 def main():
     check = "--check" in sys.argv
