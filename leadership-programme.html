@@ -78,6 +78,12 @@ img { max-width: 100%; }
 .lp-case { padding-block: 48px 56px; }
 .lp-case .case-head h3 { max-width: 16em; }
 .lp-case .case-body { grid-template-columns: minmax(0, 1fr); }
+  /* Handy: Bild oben, Text darunter, damit Label und Titel lesbar bleiben */
+  @media (max-width: 599px) {
+    .lp-case .case-head { display: block; aspect-ratio: auto; background: var(--wald); }
+    .lp-case .case-head > img { position: static; display: block; height: auto; aspect-ratio: 3 / 2; }
+    .lp-case .case-head.scrim::after { display: none; }
+  }
 .cs-body { gap: 22px; }
 .cs-title { font-size: clamp(24px, 6.6vw, 34px); color: var(--wald); max-width: 20em; }
 .cs-block { display: grid; gap: 10px; padding-top: 18px; border-top: 2px solid var(--wald); }
@@ -220,7 +226,7 @@ img { max-width: 100%; }
       <details class="case-card">
         <summary>
           <div class="photo scrim case-head">
-            <img src="img/fall.jpg" alt="" style="object-position:50% 50%">
+            <img src="img/leadership-journey.jpg" alt="" style="object-position:50% 50%">
             <div class="inner">
               <p class="kicker">Praxisbeispiel · Green Fusion</p>
               <h2 id="lp-case-titel" style="font-size:clamp(28px,8vw,44px)">Wie ein Leadership-Programm in der Praxis aussieht</h2>
