@@ -231,37 +231,7 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 <section aria-label="Upcoming events" class="ev-list-wrap">
 <div class="wrap">
 <ul class="ev-list">
-<li class="ev-card" id="moderation-intensive-en">
-<div class="ev-img"><img alt="" src="img/events/moderation-feedback-card.jpg" style="object-position:50% 30%"/></div>
-<div class="ev-body">
-<div class="ev-tags"><span class="ev-tag">Open workshop</span><span class="ev-tag lang">English</span></div>
-<h2>Moderation Intensive — Lead the Room, Don't Just Run It</h2>
-<p class="ev-meta"><span class="ph">[Date]</span> · Berlin · 3 days</p>
-<p class="ev-desc">A 3-day Train-the-Trainer experience in Berlin</p>
-<a class="btn btn-dark" href="en-event-moderation-intensive.html">Details &amp; registration</a>
-</div>
-</li>
-<li class="ev-card" id="moderation-de-1">
-<div class="ev-img"><img alt="" src="img/events/moderation-feedback-card.jpg" style="object-position:50% 30%"/></div>
-<div class="ev-body">
-<div class="ev-tags"><span class="ev-tag">Open workshop</span><span class="ev-tag lang">German</span></div>
-<h2>Train the Trainer: Moderation</h2>
-<p class="ev-meta"><span class="ph">[Date]</span> · Berlin · 3 days</p>
-<p class="ev-desc"><span class="ph">[Short description]</span></p>
-<a class="btn btn-dark" href="en-event-moderation-intensive.html">Details (English description)</a>
-</div>
-</li>
-<li class="ev-card" id="moderation-de-2">
-<div class="ev-img"><img alt="" src="img/events/moderation-feedback-card.jpg" style="object-position:50% 30%"/></div>
-<div class="ev-body">
-<div class="ev-tags"><span class="ev-tag">Open workshop</span><span class="ev-tag lang">German</span></div>
-<h2>Train the Trainer: Moderation</h2>
-<p class="ev-meta"><span class="ph">[Date]</span> · Berlin · 3 days</p>
-<p class="ev-desc"><span class="ph">[Short description]</span></p>
-<a class="btn btn-dark" href="en-event-moderation-intensive.html">Details (English description)</a>
-</div>
-</li>
-<li class="ev-card ev-network" id="learn-and-connect">
+<li class="ev-card ev-network" id="learn-and-connect" data-start="2027-01-21" data-end="2027-01-21">
 <div class="ev-img"><img alt="" src="img/strategie.jpg" style="object-position:50% 45%"/></div>
 <div class="ev-body">
 <div class="ev-tags"><span class="ev-tag">Networking meet-up</span></div>
@@ -269,6 +239,26 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 <p class="ev-meta">21 January 2027 · Berlin</p>
 <p class="ev-desc">Our leadership meetup with changing hosts: a short input, exchange in small groups, networking.</p>
 <a class="btn btn-dark" href="en-event-learn-and-connect-mci.html">Details &amp; register</a> <a class="btn btn-dark" href="en-learn-and-connect.html">Past evenings</a>
+</div>
+</li>
+<li class="ev-card" id="moderation-de-1" data-start="2027-04-20" data-end="2027-04-22">
+<div class="ev-img"><img alt="" src="img/events/moderation-feedback-card.jpg" style="object-position:50% 30%"/></div>
+<div class="ev-body">
+<div class="ev-tags"><span class="ev-tag">Open workshop</span><span class="ev-tag lang">German</span></div>
+<h2>Train the Trainer: Moderation</h2>
+<p class="ev-meta">20–22 April 2027 · Berlin · 3 days</p>
+<p class="ev-desc"><span class="ph">[Short description]</span></p>
+<a class="btn btn-dark" href="en-event-moderation-intensive.html">Details (English description)</a>
+</div>
+</li>
+<li class="ev-card" id="moderation-de-2" data-start="2027-10-26" data-end="2027-10-28">
+<div class="ev-img"><img alt="" src="img/events/moderation-feedback-card.jpg" style="object-position:50% 30%"/></div>
+<div class="ev-body">
+<div class="ev-tags"><span class="ev-tag">Open workshop</span><span class="ev-tag lang">German</span></div>
+<h2>Train the Trainer: Moderation</h2>
+<p class="ev-meta">26–28 October 2027 · Berlin · 3 days</p>
+<p class="ev-desc"><span class="ph">[Short description]</span></p>
+<a class="btn btn-dark" href="en-event-moderation-intensive.html">Details (English description)</a>
 </div>
 </li>
 </ul>
@@ -308,6 +298,18 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
   nav.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
 })();
 
+</script>
+
+<script>
+/* Events: kommende Termine nach Datum sortieren (nächster zuerst), vergangene ausblenden */
+(function () {
+  var list = document.querySelector('.ev-list'); if (!list) return;
+  var today = new Date(); today.setHours(0, 0, 0, 0);
+  var items = Array.prototype.slice.call(list.querySelectorAll('.ev-card[data-start]'));
+  items.forEach(function (li) { var end = new Date((li.getAttribute('data-end') || li.getAttribute('data-start')) + 'T23:59:59'); if (end < today) li.hidden = true; });
+  items.sort(function (a, b) { return a.getAttribute('data-start').localeCompare(b.getAttribute('data-start')); });
+  items.forEach(function (li) { list.appendChild(li); });
+})();
 </script>
 </body>
 </html>
