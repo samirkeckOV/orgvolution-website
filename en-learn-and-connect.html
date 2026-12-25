@@ -137,6 +137,11 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 .lc-title { font-size: 19px; color: var(--wald); line-height: 1.3; }
 .lc-host { font-size: 15px; color: var(--muted); }
 .lc-host b { color: var(--ink); }
+.lc-host { display: flex; align-items: center; gap: 10px; }
+.lc-host-label { font-size: 13px; color: var(--muted); }
+.lc-host img { width: auto; max-width: 150px; display: block; }
+.lc-host-name { font-weight: 700; color: var(--ink); }
+@media (min-width: 900px) { .lc-host { justify-content: flex-end; } }
 .lc-count { font-size: 15px; color: var(--muted); margin: -8px 0 18px; }
 @media (min-width: 900px) {
   .lc-hero .wrap { grid-template-columns: 1.1fr 1fr; align-items: center; column-gap: 48px; }
@@ -255,44 +260,44 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 <p class="lc-count">8 evenings, 8 hosts</p>
 <ol class="lc-list" reversed="">
 <li class="lc-item">
-<time class="lc-date">20.04.2026</time>
+<time class="lc-date" datetime="2026-04">April 2026</time>
 <h3 class="lc-title">Navigating Dilemmas</h3>
-<p class="lc-host">Host: <b>Ecosia</b></p>
+<p class="lc-host"><span class="lc-host-label">Host</span><img src="img/logos/ecosia.png" alt="Ecosia" style="height:21px" loading="lazy"></p>
 </li>
 <li class="lc-item">
-<time class="lc-date">21.10.2025</time>
+<time class="lc-date" datetime="2025-10">October 2025</time>
 <h3 class="lc-title">Systemic and individual perspectives on leadership</h3>
-<p class="lc-host">Host: <b>SAP</b></p>
+<p class="lc-host"><span class="lc-host-label">Host</span><img src="img/logos/sap.png" alt="SAP" style="height:30px" loading="lazy"></p>
 </li>
 <li class="lc-item">
-<time class="lc-date">06.05.2025</time>
+<time class="lc-date" datetime="2025-05">May 2025</time>
 <h3 class="lc-title">Misconceptions of Self-Organization</h3>
-<p class="lc-host">Host: <b>Shop Apotheke</b></p>
+<p class="lc-host"><span class="lc-host-label">Host</span><img src="img/logos/shop-apotheke.png" alt="Shop Apotheke" style="height:34px" loading="lazy"></p>
 </li>
 <li class="lc-item">
-<time class="lc-date">November 2024</time>
+<time class="lc-date" datetime="2024-11">November 2024</time>
 <h3 class="lc-title">Past and future direction</h3>
-<p class="lc-host">Host: <b>Bonial</b></p>
+<p class="lc-host"><span class="lc-host-label">Host</span><img src="img/logos/bonial.png" alt="Bonial" style="height:22px" loading="lazy"></p>
 </li>
 <li class="lc-item">
-<time class="lc-date">11.09.2024</time>
+<time class="lc-date" datetime="2024-09">September 2024</time>
 <h3 class="lc-title">Why leaders are responsible for learning</h3>
-<p class="lc-host">Host: <b>Flix</b></p>
+<p class="lc-host"><span class="lc-host-label">Host</span><img src="img/logos/flix.png" alt="Flix" style="height:21px" loading="lazy"></p>
 </li>
 <li class="lc-item">
-<time class="lc-date">07.05.2024</time>
+<time class="lc-date" datetime="2024-05">May 2024</time>
 <h3 class="lc-title">Taking responsibility</h3>
-<p class="lc-host">Host: <b>Zalando</b></p>
+<p class="lc-host"><span class="lc-host-label">Host</span><img src="img/logos/zalando.png" alt="Zalando" style="height:23px" loading="lazy"></p>
 </li>
 <li class="lc-item">
-<time class="lc-date">15.02.2024</time>
+<time class="lc-date" datetime="2024-02">February 2024</time>
 <h3 class="lc-title">Transformation in organisations: holistic approaches to change management</h3>
-<p class="lc-host">Host: <b>Oetker Digital</b></p>
+<p class="lc-host"><span class="lc-host-label">Host</span><span class="lc-host-name">Oetker Digital</span></p>
 </li>
 <li class="lc-item">
-<time class="lc-date">June 2023</time>
+<time class="lc-date" datetime="2023-06">June 2023</time>
 <h3 class="lc-title">Kick-off: Self-organisation in action · My purpose</h3>
-<p class="lc-host">Host: <b>Spreefeld Berlin</b></p>
+<p class="lc-host"><span class="lc-host-label">Host</span><img src="img/logos/orgvolution.png" alt="OrgVolution" style="height:22px" loading="lazy"></p>
 </li>
 </ol>
 </div>
