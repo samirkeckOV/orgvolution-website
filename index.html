@@ -467,6 +467,7 @@ footer a { color: #DCE6E0; }
     var speed = window.matchMedia && window.matchMedia('(max-width: 599px)').matches ? 75 : 60, paused = false, resumeAt = 0, pos = 0, last = 0;
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     function w() { return set.getBoundingClientRect().width; }
+    function s0() { return w() - set.lastElementChild.getBoundingClientRect().width; }
     function wrap() {
       var sw = w();
       if (m.scrollLeft <= 1) { m.scrollLeft += sw; }
@@ -492,12 +493,12 @@ footer a { color: #DCE6E0; }
     });
     m.addEventListener('scroll', function () { if (paused || performance.now() < resumeAt) { wrap(); } });
     function start() {
-      m.scrollLeft = w(); pos = m.scrollLeft;
+      m.scrollLeft = s0(); pos = m.scrollLeft;
       if (reduce) return;
       if ('IntersectionObserver' in window) {
         var io = new IntersectionObserver(function (es) {
           if (!es[0].isIntersecting) return;
-          io.disconnect(); m.scrollLeft = w(); pos = m.scrollLeft; last = 0; run();
+          io.disconnect(); m.scrollLeft = s0(); pos = m.scrollLeft; last = 0; run();
         }, { threshold: 0.5 });
         io.observe(m);
       } else { run(); }
