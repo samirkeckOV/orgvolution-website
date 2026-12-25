@@ -69,38 +69,51 @@ img { max-width: 100%; }
 
 
 /* Unterseite: Führungskompetenz entwickeln */
-.custom { background: var(--helios); color: var(--wald); border-radius: 22px; padding: 22px; display: grid; gap: 12px; }
-.custom h2 { font-size: clamp(24px, 6.6vw, 32px); }
-.custom p { font-size: 17px; max-width: 30em; }
-.custom .btn { justify-self: start; min-height: 48px; }
-.ws-section { padding-block: 8px 56px; }
-.ws-section > .wrap { display: grid; gap: 16px; }
-.rows { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
-.rows li { border-bottom: 1px solid var(--line); }
-.row { display: flex; align-items: center; gap: 14px; padding-block: 12px; min-height: 84px; text-decoration: none; color: var(--wald); }
-.row-img { flex: none; width: 64px; height: 64px; border-radius: 14px; }
-.row-t { flex: 1; min-width: 0; font-size: 18px; font-weight: 700; line-height: 1.25; }
-.row-arrow { flex: none; width: 40px; height: 40px; border-radius: 50%; background: var(--helios); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 20px; }
-.row:hover .row-t { text-decoration: underline; text-decoration-color: var(--helios); text-decoration-thickness: 3px; text-underline-offset: 4px; }
-@media (min-width: 900px) {
-  .ws-section > .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); column-gap: 40px; align-items: start; }
-  .row-img { width: 88px; height: 88px; }
-  .row-t { font-size: 22px; }
-}
 
 
 
-.tm-who { display: grid; gap: 1px; font-size: 14px; line-height: 1.35; }
-.tm-who b { font-size: 15px; }
-.tm-img { flex: none; border-radius: 50%; object-fit: cover; display: block; }
 .ph-tag { font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--helios); color: var(--wald); border-radius: 999px; padding: 3px 8px; justify-self: start; }
-.tm-float { position: relative; z-index: 2; margin: -36px 0 4px; background: #FFFFFF; border-radius: 20px; padding: 16px; display: flex; gap: 12px; align-items: flex-start; box-shadow: 0 8px 28px rgba(5,45,28,.16); }
-.tm-float .tm-img { width: 48px; height: 48px; }
-.tm-float .tm-body { display: grid; gap: 8px; min-width: 0; }
-.tm-float blockquote { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.45; color: var(--wald); }
-.tm-float figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; color: var(--muted); }
-@media (min-width: 900px) { .tm-float { max-width: 620px; margin-top: -56px; } }
 
+/* Kernangebot personalisierter Workshop, Kundenstimme, fünf Workshops */
+.sub-hero .hero-text.mk-intro { padding-bottom: 8px; max-width: 1180px; text-align: left; justify-items: start; }
+.mk-intro .lead { margin-left: 0; text-align: left; }
+.mk-intro .lead { font-size: clamp(19px, 2.2vw, 22px); line-height: 1.5; color: var(--wald); max-width: 34em; }
+.mk-main { background: #FDEFD1; padding-block: 48px 56px; margin-top: 24px; }
+.mk-main-grid { display: grid; gap: 28px; }
+.mk-main h2, .mk-more h2 { font-size: clamp(28px, 4vw, 40px); color: var(--wald); margin: 8px 0 14px; }
+.mk-main-text > p { max-width: 34em; margin-bottom: 22px; }
+.mk-steps { list-style: none; margin: 0 0 28px; padding: 0; display: grid; gap: 14px; counter-reset: s; }
+.mk-steps li { counter-increment: s; display: grid; grid-template-columns: 40px 1fr; column-gap: 14px; align-items: start; }
+.mk-steps li::before { content: counter(s); grid-row: span 2; width: 40px; height: 40px; border-radius: 50%; background: var(--helios); color: var(--wald); font-weight: 700; display: grid; place-items: center; }
+.mk-steps b { color: var(--wald); font-size: 18px; }
+.mk-steps span { color: var(--muted); font-size: 16px; }
+.mk-main-photo { border-radius: 16px; overflow: hidden; aspect-ratio: 4/3; }
+.mk-main-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+@media (min-width: 900px) { .mk-main-grid { grid-template-columns: 1.1fr 1fr; column-gap: 56px; align-items: center; } .mk-main { padding-block: 72px; } }
+.kv { padding-block: 56px 40px; }
+.kv .wrap { max-width: 820px; }
+.kv-fig { margin: 0; position: relative; padding-top: 34px; display: grid; gap: 14px; }
+.kv-fig::before { content: "\201C"; position: absolute; top: 18px; left: -4px; font-size: 72px; line-height: 1; font-weight: 700; color: var(--helios); }
+.kv-fig blockquote { margin: 0; padding-left: 40px; font-size: clamp(18px, 4.6vw, 22px); font-weight: 600; line-height: 1.5; color: var(--wald); }
+.kv-fig figcaption { padding-left: 40px; font-size: 15px; color: var(--muted); display: flex; align-items: center; gap: 12px; }
+.kv-img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex: none; }
+.kv-fig figcaption b { color: var(--wald); }
+.mk-more { padding-block: 32px 72px; border-top: 1px solid var(--line); }
+.mk-more-intro { color: var(--muted); max-width: 34em; margin-bottom: 24px; }
+.mk-cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.mk-card { display: grid; grid-template-columns: 72px 1fr 32px; align-items: center; gap: 14px; text-decoration: none; color: var(--wald); padding: 8px 0; border-bottom: 1px solid var(--line); }
+.mk-card-img { width: 72px; height: 72px; border-radius: 10px; overflow: hidden; }
+.mk-card-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mk-card-t { font-weight: 700; font-size: 17px; line-height: 1.3; }
+.mk-card-arrow { width: 32px; height: 32px; border-radius: 50%; background: var(--helios); display: grid; place-items: center; font-weight: 700; }
+@media (min-width: 900px) {
+  .mk-cards { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; }
+  .mk-card { grid-template-columns: 1fr; grid-template-rows: auto 1fr auto; gap: 12px; border: 1px solid var(--line); border-radius: 14px; padding: 0 0 14px; overflow: hidden; height: 100%; align-items: start; }
+  .mk-card-img { width: 100%; height: auto; aspect-ratio: 4/3; border-radius: 0; }
+  .mk-card-t { padding: 0 14px; font-size: 16px; }
+  .mk-card-arrow { margin: 0 14px; }
+  .mk-card:hover { border-color: var(--helios); }
+}
 </style>
 <link rel="stylesheet" href="css/chrome.css?v=cc1b57f3">
 
@@ -166,69 +179,49 @@ img { max-width: 100%; }
         <h1 id="einstieg-titel">Führungs­kompetenz entwickeln</h1>
       </div>
     </div>
-    <div class="wrap hero-text">
-      <!-- Kundenstimme übernommen von orgvolution.de (Wortlaut unverändert) -->
-      <figure class="tm-float">
-        <img class="tm-img" src="img/kunden/stefan.jpg" alt="Stefan" width="48" height="48">
-        <div class="tm-body">
-          <blockquote>„Wir haben durch OrgVolution verstanden, was moderne Software- und Produktentwicklung für unsere Organisation bedeutet. Die Trainer kannten sich in der Tiefe aus, aber hatten auch sehr viele praktische Tipps und Beispiele, so dass das Gelernte auch richtig mit Leben gefüllt war und direkt realistisch anwendbar. Die Vorbereitung, die Zusammenarbeit, die ganzen Lernmethoden, das Setup insgesamt waren einfach super. Jederzeit wieder.“</blockquote>
-          <figcaption><span class="tm-who"><b>Stefan</b><span>IT Leiter, PVS Holding</span></span></figcaption>
-        </div>
-      </figure>
-      <p class="lead">Unsere Workshops vermitteln Handwerkszeug, das Führungskräfte direkt in ihrem Alltag anwenden können. Wir arbeiten pragmatisch, mit konkreten Beispielen und Übungen, die sich auf die eigene Führungspraxis übertragen lassen.</p>
-      <p>Wir entwickeln individuelle Workshops, um konkrete Herausforderungen zu lösen oder bestimmte Führungskompetenzen zu vermitteln. Für wiederkehrende Führungsthemen bieten wir fünf ausgearbeitete Workshops an, die wir immer ein Stück weit an eure Situation anpassen.</p>
+    <div class="wrap hero-text mk-intro">
+      <p class="lead">Führung lässt sich nicht von der Stange entwickeln. Deshalb bauen wir eure Workshops um eure konkrete Herausforderung herum – mit Handwerkszeug, das Führungskräfte direkt in ihrem Alltag anwenden.</p>
     </div>
   </section>
 
-  <section class="ws-section" aria-label="Workshops">
-    <div class="wrap">
-      <div class="custom">
-        <h2>Personalisierter Workshop</h2>
-        <p>Für eure konkrete Herausforderung oder die Führungskompetenz, die ihr entwickeln möchtet.</p>
-
-        <a class="btn btn-dark" href="erstgespraech.html">Kontakt anfragen</a>
+  <section class="mk-main" aria-labelledby="mk-main-titel">
+    <div class="wrap mk-main-grid">
+      <div class="mk-main-text">
+        <p class="eyebrow">Unser Kernangebot</p>
+        <h2 id="mk-main-titel">Ein Workshop für eure Herausforderung</h2>
+        <p>Für eure konkrete Herausforderung oder die Führungskompetenz, die ihr entwickeln möchtet. Wir arbeiten pragmatisch, mit Beispielen und Übungen aus eurem Alltag.</p>
+        <ol class="mk-steps">
+          <li><b>Verstehen</b><span>Im Erstgespräch klären wir, woran es hakt und was sich verändern soll.</span></li>
+          <li><b>Zuschneiden</b><span>Wir entwickeln den Workshop für eure Führungskräfte, eure Themen und euer Format.</span></li>
+          <li><b>Umsetzen</b><span>Wir führen ihn durch und sorgen dafür, dass das Gelernte im Alltag ankommt.</span></li>
+        </ol>
+        <a class="btn btn-dark" href="erstgespraech.html">Erstgespräch vereinbaren</a>
       </div>
-      <ul class="rows">
-        <li>
-          
-          <a class="row" href="workshop-effektive-meetings.html">
-            <span class="photo row-img"><img src="img/ws-effektive-meetings.jpg" alt="" style="object-position:50% 50%"></span>
-            <span class="row-t">Effektive Meetings gestalten</span>
-            <span class="row-arrow" aria-hidden="true">→</span>
-          </a>
-        </li>
-        <li>
-          
-          <a class="row" href="workshop-schwierige-gespraeche-feedback.html">
-            <span class="photo row-img"><img src="img/ws-schwierige-gespraeche.jpg" alt="" style="object-position:65% 50%"></span>
-            <span class="row-t">Schwierige Gespräche führen &amp; Feedback geben</span>
-            <span class="row-arrow" aria-hidden="true">→</span>
-          </a>
-        </li>
-        <li>
-          
-          <a class="row" href="workshop-moderationskompetenz.html">
-            <span class="photo row-img"><img src="img/w3.jpg" alt="" style="object-position:60% 50%"></span>
-            <span class="row-t">Moderations­kompetenz aufbauen</span>
-            <span class="row-arrow" aria-hidden="true">→</span>
-          </a>
-        </li>
-        <li>
-          
-          <a class="row" href="workshop-high-performance-teams.html">
-            <span class="photo row-img"><img src="img/ws-high-performance.jpg" alt="" style="object-position:50% 50%"></span>
-            <span class="row-t">High-Performance-Teams aufbauen</span>
-            <span class="row-arrow" aria-hidden="true">→</span>
-          </a>
-        </li>
-        <li>
-          
-          <a class="row" href="workshop-agile-leadership.html">
-            <span class="photo row-img"><img src="img/ws-agile-leadership.jpg" alt="" style="object-position:60% 45%"></span>
-            <span class="row-t">Agile Leadership leben</span>
-            <span class="row-arrow" aria-hidden="true">→</span>
-          </a>
-        </li>
+      <div class="photo mk-main-photo"><img src="img/fuehrung.jpg" alt="" style="object-position:50% 40%" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="kv" aria-label="Kundenstimme">
+    <div class="wrap">
+      <!-- Kundenstimme von orgvolution.de, gekürzt ([…] = ausgelassen) -->
+      <figure class="kv-fig">
+        <blockquote>„Wir haben durch OrgVolution verstanden, was moderne Software- und Produktentwicklung für unsere Organisation bedeutet. Die Trainer kannten sich in der Tiefe aus, aber hatten auch sehr viele praktische Tipps und Beispiele, so dass das Gelernte auch richtig mit Leben gefüllt war und direkt realistisch anwendbar. […] Jederzeit wieder.“</blockquote>
+        <figcaption><img class="kv-img" src="img/kunden/stefan.jpg" alt="Stefan" width="64" height="64" loading="lazy"><span><b>Stefan</b> · IT-Leiter, PVS Holding</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="mk-more" aria-labelledby="mk-more-titel">
+    <div class="wrap">
+      <p class="eyebrow">Erprobte Themen als Ausgangspunkt</p>
+      <h2 id="mk-more-titel">Oder ihr startet mit einem unserer fünf Workshops</h2>
+      <p class="mk-more-intro">Für wiederkehrende Führungsthemen haben wir fünf Workshops ausgearbeitet. Auch die passen wir an eure Situation an.</p>
+      <ul class="mk-cards">
+          <li><a class="mk-card" href="workshop-effektive-meetings.html"><span class="mk-card-img"><img src="img/ws-effektive-meetings.jpg" alt="" style="object-position:50% 50%" loading="lazy"></span><span class="mk-card-t">Effektive Meetings gestalten</span><span class="mk-card-arrow" aria-hidden="true">→</span></a></li>
+          <li><a class="mk-card" href="workshop-schwierige-gespraeche-feedback.html"><span class="mk-card-img"><img src="img/ws-schwierige-gespraeche.jpg" alt="" style="object-position:65% 50%" loading="lazy"></span><span class="mk-card-t">Schwierige Gespräche führen &amp; Feedback geben</span><span class="mk-card-arrow" aria-hidden="true">→</span></a></li>
+          <li><a class="mk-card" href="workshop-moderationskompetenz.html"><span class="mk-card-img"><img src="img/w3.jpg" alt="" style="object-position:60% 50%" loading="lazy"></span><span class="mk-card-t">Moderations­kompetenz aufbauen</span><span class="mk-card-arrow" aria-hidden="true">→</span></a></li>
+          <li><a class="mk-card" href="workshop-high-performance-teams.html"><span class="mk-card-img"><img src="img/ws-high-performance.jpg" alt="" style="object-position:50% 50%" loading="lazy"></span><span class="mk-card-t">High-Performance-Teams aufbauen</span><span class="mk-card-arrow" aria-hidden="true">→</span></a></li>
+          <li><a class="mk-card" href="workshop-agile-leadership.html"><span class="mk-card-img"><img src="img/ws-agile-leadership.jpg" alt="" style="object-position:60% 45%" loading="lazy"></span><span class="mk-card-t">Agile Leadership leben</span><span class="mk-card-arrow" aria-hidden="true">→</span></a></li>
       </ul>
     </div>
   </section>
