@@ -23,7 +23,7 @@ var OV_CONSENT_CONFIG = {
     text: 'We use cookies to understand how our website is used (statistics) and to measure the success of our ads (marketing). We only do this with your consent. You can change your choice at any time.',
     accept: 'Accept all', reject: 'Reject all', settings: 'Settings', save: 'Save selection',
     nec: 'Necessary', necD: 'Stores your cookie choice. Always active.',
-    stat: 'Statistics', statD: 'Google Analytics: anonymous usage statistics.',
+    stat: 'Statistics', statD: 'Google Analytics: usage statistics.',
     mkt: 'Marketing', mktD: 'Google Ads: measures whether our ads lead to registrations.',
     privacy: 'Privacy policy', always: 'Always on'
   } : {
@@ -31,7 +31,7 @@ var OV_CONSENT_CONFIG = {
     text: 'Wir nutzen Cookies, um zu verstehen, wie unsere Website genutzt wird (Statistik), und um den Erfolg unserer Anzeigen zu messen (Marketing). Das tun wir nur mit deiner Einwilligung. Du kannst deine Wahl jederzeit ändern.',
     accept: 'Alle akzeptieren', reject: 'Alle ablehnen', settings: 'Einstellungen', save: 'Auswahl speichern',
     nec: 'Notwendig', necD: 'Speichert deine Cookie-Auswahl. Immer aktiv.',
-    stat: 'Statistik', statD: 'Google Analytics: anonyme Nutzungsstatistik.',
+    stat: 'Statistik', statD: 'Google Analytics: Nutzungsstatistik.',
     mkt: 'Marketing', mktD: 'Google Ads: misst, ob unsere Anzeigen zu Anmeldungen führen.',
     privacy: 'Datenschutzerklärung', always: 'Immer aktiv'
   };
