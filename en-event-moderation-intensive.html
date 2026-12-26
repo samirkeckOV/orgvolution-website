@@ -156,6 +156,12 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 .ed-quote { margin: 0; padding: 26px 0; border-top: 3px solid var(--helios); border-bottom: 3px solid var(--helios); display: grid; gap: 12px; }
 .ed-quote blockquote { margin: 0; font-size: clamp(20px, 5.4vw, 26px); font-weight: 600; line-height: 1.4; color: var(--wald); }
 .ed-quote figcaption { font-size: 15px; color: var(--muted); }
+.ed-quotes { display: grid; gap: 28px; }
+.ed-quotes .ed-quote blockquote { font-size: clamp(17px, 4.4vw, 19px); font-weight: 500; line-height: 1.55; }
+.ed-quotes .ed-quote blockquote p { margin: 0 0 .8em; }
+.ed-quotes .ed-quote blockquote p:last-child { margin: 0; }
+.ed-quotes .ed-quote figcaption strong { color: var(--wald); font-size: 16px; }
+@media (min-width: 900px) { .ed-quotes { grid-template-columns: repeat(3, 1fr); gap: 32px; align-items: start; } }
 .ed-cta { padding-block: 8px 48px; }
 .ed-cta .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; }
 .ed-cta .meta { font-weight: 700; color: var(--wald); }
@@ -318,10 +324,20 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 <section aria-labelledby="ed-say" class="ed-sec" style="padding-top:0">
 <div class="wrap">
 <h2 id="ed-say">What participants say</h2>
-<figure class="ed-quote">
-<blockquote>"Just being aware of my role and my impact — through all the practice and your feedback — gave me real confidence and steadiness. I was noticeably calmer than usual. And on several things I simply acted better on instinct, thanks to the practice."</blockquote>
-<figcaption>— <span class="ph">[First name, role]</span></figcaption>
-</figure>
+<div class="ed-quotes">
+        <figure class="ed-quote">
+          <blockquote><p>The moderation workshop helped me realize that every group is different and that spontaneous situations are completely normal. Good moderation is not about sticking rigidly to the agenda, but about catching these moments and responding to them.</p><p>At the same time, I felt safe, valued, and heard at all times. Despite the short time, real connections emerged. That is something I consistently experience in workshops with Ümit and Samir, and one of the main reasons I keep coming back.</p></blockquote>
+          <figcaption><strong>Alina</strong><br>Teamassistent Politics and Public Sector, Wikimedia</figcaption>
+        </figure>
+        <figure class="ed-quote">
+          <blockquote><p>Just being aware of my role and my impact, through all the practice and your feedback, gave me real confidence and steadiness. I was noticeably calmer than usual. And on several things I simply acted better on instinct, thanks to the practice.</p></blockquote>
+          <figcaption><strong>Jana</strong><br>Innovation Manager, KI Park</figcaption>
+        </figure>
+        <figure class="ed-quote">
+          <blockquote><p>Practicing yourself and getting sharp, immediate feedback is one thing. Being able to watch two senior trainers facilitate live, over three full days, is another. That combination is what makes this workshop rare. Their professionalism is matched by real pragmatism, aliveness and passion for the craft and the people in the room. The space they created felt safe enough that I actually pushed my own edges and what I took away didn't evaporate once the workshop was over.</p></blockquote>
+          <figcaption><strong>Sophie</strong><br>Exited Founder, Agenturmatching</figcaption>
+        </figure>
+      </div>
 </div>
 </section>
 <section aria-labelledby="blick-titel" class="ws-block" style="padding-top:8px">
