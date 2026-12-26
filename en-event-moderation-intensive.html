@@ -280,7 +280,7 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 </section>
 <section aria-label="Reserve" class="ed-cta">
 <div class="wrap">
-<span class="meta">3 days · Berlin · <span class="ph">[Dates]</span></span>
+<span class="meta"><span class="nw">3 days · Berlin · in German</span> · <span class="nw">20–22 April 2027</span> · <span class="nw">26–28 October 2027</span></span>
 <a class="btn btn-primary" href="#register">Reserve your place →</a>
 </div>
 </section>
@@ -364,7 +364,8 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 <div><dt>Format</dt><dd>3 full days, in person</dd></div>
 <div><dt>Location</dt><dd>Berlin</dd></div>
 <div><dt>Group size</dt><dd>max. 8 participants, 2 trainers</dd></div>
-<div><dt>Dates</dt><dd><span class="ph" style="color:#DCE6E0">[Dates]</span></dd></div>
+<div><dt>Dates</dt><dd>20–22 April 2027<br>26–28 October 2027</dd></div>
+<div><dt>Language</dt><dd>German</dd></div>
 <div><dt>Investment</dt><dd>€1,600 per participant plus 19% VAT</dd></div>
 <div><dt>Prerequisites</dt><dd>none — just the willingness to practice in front of the group</dd></div>
 </dl>
@@ -434,7 +435,7 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
    WEB3FORMS_KEY: Access Key von web3forms.com (öffentlich, darf im HTML stehen). Die Anmeldungen gehen an die E-Mail-Adresse, mit der der Key erstellt wurde.
    EVENT_DATES:   Auswahl im Formular. Neue Termine einfach ergänzen. */
 var WEB3FORMS_KEY = "";
-var EVENT_DATES = ["[Dates]"];
+var EVENT_DATES = ["20–22 April 2027", "26–28 October 2027"];
 /* ===== Ende ANMELDUNG ===== */
 (function () {
   var form = document.getElementById('register'), status = document.getElementById('rf-status'), sel = document.getElementById('rf-dates');
@@ -443,7 +444,7 @@ var EVENT_DATES = ["[Dates]"];
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if (!form.checkValidity()) { form.reportValidity(); return; }
-    if (!WEB3FORMS_KEY) { show('The registration form is not connected yet.', false); return; }
+    if (!WEB3FORMS_KEY) { show('The registration form is not connected yet. Please register by email at samir.keck@orgvolution.de.', false); return; }
     var data = Object.fromEntries(new FormData(form).entries());
     if (data.botcheck) return;
     data.access_key = WEB3FORMS_KEY; data.subject = 'Anmeldung: Moderation Intensive – ' + data.first_name + ' ' + data.last_name;
