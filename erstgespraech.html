@@ -125,6 +125,12 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 .bk-frame iframe { display: block; width: 100%; height: 720px; border: 0; }
 .bk-fallback { display: grid; gap: 14px; justify-items: start; padding: 24px; border-radius: 20px; background: var(--wald-soft); }
 .bk-fallback p { max-width: 36em; }
+.bk-consent { display: grid; gap: 16px; padding: 24px; border-radius: 20px; background: var(--wald-soft); }
+.bk-consent p { max-width: 38em; }
+.bk-consent a { color: var(--wald); font-weight: 700; }
+.bk-consent-btns { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; }
+.bk-consent .bk-ext { font-size: 15px; }
+.bk-consent button { font: inherit; font-weight: 700; border: 0; cursor: pointer; }
 .bk-alt { margin-top: 22px; font-size: 15px; color: var(--muted); }
 .bk-alt a { color: var(--wald); font-weight: 700; }
 @media (min-width: 900px) { .bk-frame iframe { height: 760px; } }
@@ -254,20 +260,23 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 </script>
 
 <script>
-/* ===== BUCHUNG: hier den Kalender eintragen =====
-   BOOKING_EMBED_URL: Einbettungs-Link des Google-Kalender-Terminplans (Terminplan > Teilen > "Website-Einbettung", Link mit ...?gv=true).
-                      Ist er gesetzt, erscheint der Kalender direkt auf dieser Seite.
-   BOOKING_URL:       Fallback-Link, solange kein Einbettungs-Link gesetzt ist (aktuell: Buchung auf orgvolution.de). */
-var BOOKING_EMBED_URL = "";
-var BOOKING_URL = "https://orgvolution.de/termin-vereinbaren/";
+/* ===== BUCHUNG: Zeeg-Terminseite "Erstgespräch" (zeeg.me/samirkeck/erstgespraech) =====
+   Einstellungen (Dauer, Zeiten, Vorlauf) werden in Zeeg gepflegt, nicht hier.
+   Der Kalender lädt erst nach Klick auf "Kalender laden" (vorher keine Daten an Zeeg). */
+var ZEEG_USER = "samirkeck";
+var ZEEG_EVENT = "erstgespraech";
+var BOOKING_URL = "https://zeeg.me/" + ZEEG_USER + "/" + ZEEG_EVENT;
 /* ===== Ende BUCHUNG ===== */
 (function () {
   var slot = document.getElementById('bk-slot');
-  if (BOOKING_EMBED_URL) {
-    slot.innerHTML = '<div class="bk-frame"><iframe src="' + BOOKING_EMBED_URL + '" title="Termin für ein Erstgespräch buchen" loading="lazy"></iframe></div>';
-  } else {
-    slot.innerHTML = '<div class="bk-fallback"><p>Wähle im Kalender einen freien Termin. Die Buchung öffnet sich in einem neuen Fenster.</p><a class="btn btn-primary" href="' + BOOKING_URL + '" target="_blank" rel="noopener">Termin im Kalender wählen ↗</a></div>';
-  }
+  slot.innerHTML = '<div class="bk-consent"><p>Der Buchungskalender wird von Zeeg (Zeeg GmbH, Berlin, Server in Deutschland) bereitgestellt. Wenn du ihn lädst, werden Daten wie deine IP-Adresse an Zeeg übertragen. Mehr in der <a href="datenschutz.html#terminbuchung">Datenschutzerklärung</a>.</p><div class="bk-consent-btns"><button type="button" class="btn btn-primary" id="bk-load">Kalender laden</button><a class="bk-ext" href="' + BOOKING_URL + '" target="_blank" rel="noopener">Lieber direkt bei Zeeg buchen ↗</a></div></div>';
+  document.getElementById('bk-load').addEventListener('click', function () {
+    slot.innerHTML = '<div class="bk-frame"><div class="zeeg-inline-widget" id="zeeg-embed-' + ZEEG_USER + '-' + ZEEG_EVENT + '" style="min-width: 320px; height: 760px"></div></div>';
+    var sc = document.createElement('script');
+    sc.src = 'https://assets.zeeg.me/embed.min.js'; sc.async = true;
+    sc.setAttribute('data-user', ZEEG_USER); sc.setAttribute('data-event-type', ZEEG_EVENT); sc.setAttribute('data-redirect-parent', 'true');
+    slot.appendChild(sc);
+  });
 })();
 </script>
 </body>
