@@ -161,7 +161,8 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 .ed-quotes .ed-quote figcaption strong { color: var(--wald); font-size: 16px; }
 @media (min-width: 900px) { .ed-quotes { grid-template-columns: repeat(3, 1fr); gap: 32px; align-items: start; } }
 .ed-cta { padding-block: 8px 48px; }
-.ed-cta .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; }
+.ed-cta .wrap { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+.ed-cta .meta .nw { white-space: nowrap; }
 .ed-cta .meta { font-weight: 700; color: var(--wald); }
 @media (min-width: 900px) {
   .ed-sec { padding-block: 56px; }
@@ -259,7 +260,7 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 
   <section class="ed-cta" aria-label="Platz reservieren">
     <div class="wrap">
-      <span class="meta">3 Tage · Berlin · 20.–22. April 2027 · 26.–28. Oktober 2027</span>
+      <span class="meta"><span class="nw">3 Tage · Berlin</span> · <span class="nw">20.–22. April 2027</span> · <span class="nw">26.–28. Oktober 2027</span></span>
       <a class="btn btn-primary" href="#register">Platz reservieren →</a>
     </div>
   </section>
