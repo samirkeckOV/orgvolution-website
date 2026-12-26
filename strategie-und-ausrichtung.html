@@ -375,7 +375,8 @@ img { max-width: 100%; }
 /* ===== KUNDENSTIMMEN: Platzhalter hier durch freigegebene Zitate und Fotos ersetzen =====
    img: Pfad zum Porträt (leer = neutrale Silhouette), placeholder: false sobald freigegeben */
 var KUNDENSTIMMEN = {
-  purpose:   { quote: "Ihr habt uns geholfen, unseren Purpose neu zu hinterfragen und auf den Punkt zu bringen.", name: "[Name]", role: "[Rolle]", org: "Nimiq", img: "", placeholder: true },
+  /* purpose: Wortlaut mit Paul abgestimmt */
+  purpose:   { quote: "Als Gründer dachte ich, unser Purpose sei klar, er stand ja in meinem Kopf. Mit OrgVolution haben wir ihn gemeinsam mit dem ganzen Team erarbeitet und in Worte gefasst, hinter denen alle stehen. Seitdem treffen wir Entscheidungen schneller, weil alle wissen, wofür wir eigentlich da sind und wofür nicht.", name: "Paul", role: "Founder", org: "", img: "img/kunden/paul.jpg", placeholder: false },
   strategie: { quote: "Die Zusammenarbeit mit OrgVolution öffnet neue Perspektiven. Es ist genau die richtige Mischung Denkprozesse anzustoßen und zu visualisieren und eigene Erfahrungen als Inspiration einzubringen. Auf Top-Management Ebene haben wir dadurch einen wirklichen Mehrwert für die strategische Ausrichtung unserer Organisation", name: "Andreas", role: "Managing Director", org: "MCI Deutschland GmbH", img: "img/kunden/andreas.jpg", placeholder: false },
   /* ziele: Übersetzung aus dem Englischen (Original auf orgvolution.de/facilitation-2) */
   ziele:     { quote: "Die Moderator:innen von OrgVolution haben uns wie von Zauberhand in sehr kurzer Zeit zum eigentlichen Kern unserer Herausforderungen geführt. Sie haben uns viel Inspiration und gut durchdachte Prozesse gegeben, mit denen wir zu umsetzbaren und praxistauglichen Lösungen gekommen sind. Wir haben viel mehr Klarheit für uns selbst gewonnen. Vielen Dank für eure Analyse, die Begleitung vor Ort und die Nachbetreuung.", name: "Edo", role: "Head of People & Culture", org: "Mika Health", img: "img/kunden/edo.jpg", placeholder: false },
@@ -387,7 +388,7 @@ var KUNDENSTIMMEN = {
   document.querySelectorAll('[data-quote]').forEach(function (fig) {
     var d = KUNDENSTIMMEN[fig.dataset.quote]; if (!d) return;
     fig.querySelector('[data-q="quote"]').textContent = '\u201E' + d.quote + '\u201C';
-    fig.querySelector('[data-q="caption"]').textContent = d.name + ' \u00B7 ' + d.role + ', ' + d.org;
+    fig.querySelector('[data-q="caption"]').textContent = d.name + ' \u00B7 ' + [d.role, d.org].filter(Boolean).join(', ');
     var img = fig.querySelector('[data-q="img"]');
     if (d.img) { img.src = d.img; img.alt = d.name; img.hidden = false; var sil = fig.querySelector('.sa-sil'); if (sil) sil.remove(); }
     if (!d.placeholder) fig.querySelector('[data-q="flag"]').remove();
