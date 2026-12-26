@@ -141,8 +141,10 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 /* Event-Detailseite */
 .ed-sec { padding-block: 40px; }
 .ed-dark { background: var(--wald); }
-.sub-hero .hero-text.ev-hero-text { max-width: 1180px; }
-.ed-sec .wrap { display: grid; gap: 16px; max-width: 900px; }
+.sub-hero .hero-text.ev-hero-text { max-width: 1180px; justify-items: start; text-align: left; padding-bottom: 20px; }
+.sub-hero .hero-text.ev-hero-text .lead { margin-inline: 0; max-width: 40em; }
+.ed-sec .wrap { display: grid; gap: 16px; max-width: 1180px; }
+.ed-sec .wrap > p, .ed-sec .wrap > .ed-list { max-width: 40em; }
 .ed-sec h2 { font-size: clamp(28px, 7.6vw, 44px); color: var(--wald); }
 .ed-sec p { font-size: 18px; line-height: 1.65; max-width: 36em; }
 .ed-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
@@ -178,7 +180,7 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 .ed-quotes .ed-quote blockquote p:last-child { margin: 0; }
 .ed-quotes .ed-quote figcaption strong { color: var(--wald); font-size: 16px; }
 @media (min-width: 900px) { .ed-quotes { grid-template-columns: repeat(3, 1fr); gap: 32px; align-items: start; } }
-.ed-cta { padding-block: 8px 48px; }
+.ed-cta { padding-block: 4px 40px; }
 .ed-cta .wrap { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
 .ed-cta .meta .nw { white-space: nowrap; }
 .ed-cta .meta { font-weight: 700; color: var(--wald); }
@@ -306,7 +308,7 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 </div>
 </section>
 <section aria-labelledby="ed-walk" class="ws-block" style="padding-top:8px">
-<div class="wrap" style="max-width:1000px">
+<div class="wrap" style="max-width:1180px">
 <h2 id="ed-walk">What you'll walk away with</h2>
 <ul class="outcomes" style="grid-template-columns:none">
 <li><svg aria-hidden="true" viewbox="0 0 28 28"><circle cx="14" cy="14" fill="#FFB108" r="14"></circle><path d="M8.5 14.5l3.6 3.6 7.4-8" fill="none" stroke="#052D1C" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"></path></svg><span><strong>Read a group and adapt.</strong> A feel for what a specific group and situation needs, and the range to adjust your style and methods on the spot — not from a model, but from having done it.</span></li>
@@ -351,7 +353,7 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 </div>
 </section>
 <section aria-labelledby="blick-titel" class="ws-block" style="padding-top:8px">
-<div class="wrap ws-split" style="max-width:1000px">
+<div class="wrap ws-split" style="max-width:1180px">
 <div class="facts-panel">
 <h2 id="blick-titel">The details</h2>
 <dl aria-labelledby="blick-titel" class="facts-list">
