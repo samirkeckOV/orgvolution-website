@@ -156,6 +156,22 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 .ed-quote { margin: 0; padding: 26px 0; border-top: 3px solid var(--helios); border-bottom: 3px solid var(--helios); display: grid; gap: 12px; }
 .ed-quote blockquote { margin: 0; font-size: clamp(20px, 5.4vw, 26px); font-weight: 600; line-height: 1.4; color: var(--wald); }
 .ed-quote figcaption { font-size: 15px; color: var(--muted); }
+.tq-grid { display: grid; gap: 32px; }
+.tq-card { margin: 0; display: grid; gap: 14px; align-content: start; }
+.tq-card blockquote { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.65; }
+.tq-who { display: flex; gap: 12px; align-items: center; }
+.tq-who img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex: none; }
+.tq-who b { display: block; color: var(--wald); font-size: 15px; line-height: 1.3; }
+.tq-who span { display: block; font-size: 13px; color: var(--muted); line-height: 1.35; }
+.tq-feat { padding-left: 22px; border-left: 3px solid var(--helios); }
+.tq-feat blockquote { color: var(--wald); font-size: clamp(17px, 4.6vw, 19px); font-weight: 500; line-height: 1.55; }
+.tq-feat .tq-who img { width: 52px; height: 52px; }
+.tq-side { display: grid; gap: 28px; }
+.tq-side .tq-card { padding-top: 20px; border-top: 1px solid var(--line); }
+@media (min-width: 900px) {
+  .tq-grid { grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: start; }
+  .tq-side .tq-card:first-child { padding-top: 0; border-top: 0; }
+}
 .ed-quotes { display: grid; gap: 28px; }
 .ed-quotes .ed-quote blockquote { font-size: clamp(17px, 4.4vw, 19px); font-weight: 500; line-height: 1.55; }
 .ed-quotes .ed-quote blockquote p { margin: 0 0 .8em; }
@@ -324,19 +340,12 @@ h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 <section aria-labelledby="ed-say" class="ed-sec" style="padding-top:0">
 <div class="wrap">
 <h2 id="ed-say">What participants say</h2>
-<div class="ed-quotes">
-        <figure class="ed-quote">
-          <blockquote><p>The moderation workshop helped me realize that every group is different and that spontaneous situations are completely normal. Good moderation is not about sticking rigidly to the agenda, but about catching these moments and responding to them.</p><p>At the same time, I felt safe, valued, and heard at all times. Despite the short time, real connections emerged. That is something I consistently experience in workshops with Ümit and Samir, and one of the main reasons I keep coming back.</p></blockquote>
-          <figcaption><strong>Alina</strong><br>Teamassistent Politics and Public Sector, Wikimedia</figcaption>
-        </figure>
-        <figure class="ed-quote">
-          <blockquote><p>Just being aware of my role and my impact, through all the practice and your feedback, gave me real confidence and steadiness. I was noticeably calmer than usual. And on several things I simply acted better on instinct, thanks to the practice.</p></blockquote>
-          <figcaption><strong>Jana</strong><br>Innovation Manager, KI Park</figcaption>
-        </figure>
-        <figure class="ed-quote">
-          <blockquote><p>Practicing yourself and getting sharp, immediate feedback is one thing. Being able to watch two senior trainers facilitate live, over three full days, is another. That combination is what makes this workshop rare. Their professionalism is matched by real pragmatism, aliveness and passion for the craft and the people in the room. The space they created felt safe enough that I actually pushed my own edges and what I took away didn't evaporate once the workshop was over.</p></blockquote>
-          <figcaption><strong>Sophie</strong><br>Exited Founder, Agenturmatching</figcaption>
-        </figure>
+<div class="tq-grid">
+        <figure class="tq-card tq-feat"><blockquote>Practicing yourself and getting sharp, immediate feedback is one thing. Being able to watch two senior trainers facilitate live, over three full days, is another. That combination is what makes this workshop rare. Their professionalism is matched by real pragmatism, aliveness and passion for the craft and the people in the room. The space they created felt safe enough that I actually pushed my own edges and what I took away didn't evaporate once the workshop was over.</blockquote><figcaption class="tq-who"><img src="img/kunden/sophie.jpg" alt="Sophie" width="52" height="52" loading="lazy"><div><b>Sophie</b><span>Exited Founder, Agenturmatching</span></div></figcaption></figure>
+        <div class="tq-side">
+          <figure class="tq-card"><blockquote>Just being aware of my role and my impact, through all the practice and your feedback, gave me real confidence and steadiness. I was noticeably calmer than usual. And on several things I simply acted better on instinct, thanks to the practice.</blockquote><figcaption class="tq-who"><img src="img/kunden/jana.jpg" alt="Jana" width="52" height="52" loading="lazy"><div><b>Jana</b><span>Innovation Manager, KI Park</span></div></figcaption></figure>
+          <figure class="tq-card"><blockquote>The moderation workshop helped me realize that every group is different and that spontaneous situations are completely normal. Good moderation is not about sticking rigidly to the agenda, but about catching these moments and responding to them. At the same time, I felt safe, valued, and heard at all times. Despite the short time, real connections emerged. That is something I consistently experience in workshops with Ümit and Samir, and one of the main reasons I keep coming back.</blockquote><figcaption class="tq-who"><img src="img/kunden/alina.jpg" alt="Alina" width="52" height="52" loading="lazy"><div><b>Alina</b><span>Teamassistent Politics and Public Sector, Wikimedia</span></div></figcaption></figure>
+        </div>
       </div>
 </div>
 </section>
