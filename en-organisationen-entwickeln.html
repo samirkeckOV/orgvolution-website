@@ -86,6 +86,15 @@ img { max-width: 100%; }
 .oe-jump a:last-child { border-radius: 0 16px 16px 0; }
 .oe-jump a .ar { flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--paper); display: flex; align-items: center; justify-content: center; font-size: 15px; }
 .oe-jump a.active { background: var(--helios); }
+.oe-jump { transition: box-shadow .25s ease; }
+.oe-jump .wrap, .oe-jump a, .oe-jump a .ar { transition: padding .25s ease, min-height .25s ease, font-size .25s ease, width .25s ease, height .25s ease, opacity .2s ease, margin .25s ease; }
+.oe-jump.is-compact { box-shadow: 0 6px 18px rgba(5,45,28,.08); }
+.oe-jump.is-compact .wrap { padding-block: 6px; }
+.oe-jump.is-compact a { min-height: 40px; padding: 6px 12px; font-size: 14px; }
+.oe-jump.is-compact a:first-child { border-radius: 12px 0 0 12px; }
+.oe-jump.is-compact a:last-child { border-radius: 0 12px 12px 0; }
+.oe-jump.is-compact a .ar { width: 0; height: 0; opacity: 0; overflow: hidden; margin-left: -10px; }
+@media (prefers-reduced-motion: reduce) { .oe-jump, .oe-jump .wrap, .oe-jump a, .oe-jump a .ar { transition: none; } }
 .tone.oe-sec { padding-block: 48px 64px; scroll-margin-top: 150px; }
 .tone-wald.oe-sec .oe-grid h2, .tone-wald.oe-sec .oe-line, .tone-wald.oe-sec .oe-help { color: #FFFFFF; }
 .tone-wald.oe-sec .oe-text p:not(.oe-help) { color: #DCE6E0; }
@@ -104,6 +113,8 @@ img { max-width: 100%; }
   .oe-jump { top: 74px; }
   .oe-jump .wrap { padding-block: 14px; }
   .oe-jump a { min-height: 76px; padding: 16px 24px; font-size: 19px; }
+  .oe-jump.is-compact .wrap { padding-block: 8px; }
+  .oe-jump.is-compact a { min-height: 46px; padding: 8px 20px; font-size: 16px; }
   .tone.oe-sec { padding-block: 96px 104px; scroll-margin-top: 190px; }
   .oe-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: 72px; align-items: start; }
   .oe-head { display: grid; gap: 28px; position: sticky; top: 190px; }
@@ -283,6 +294,14 @@ img { max-width: 100%; }
   var h = document.querySelector('header.top'), j = document.querySelector('.oe-jump');
   function fit() { j.style.top = (h.getBoundingClientRect().height + (parseFloat(getComputedStyle(h).top) || 0) - 1) + 'px'; }
   fit(); window.addEventListener('resize', fit);
+})();
+</script>
+<script>
+(function () {
+  var j = document.querySelector('.oe-jump'), hero = document.querySelector('.oe-hero');
+  if (!j) return;
+  function upd() { var lim = hero ? hero.getBoundingClientRect().bottom : 0; j.classList.toggle('is-compact', lim < 160 && window.scrollY > 40); }
+  upd(); window.addEventListener('scroll', upd, { passive: true });
 })();
 </script>
 </body>
