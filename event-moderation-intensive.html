@@ -79,7 +79,9 @@ img { max-width: 100%; }
 .facts-panel { background: var(--wald); color: #FFFFFF; border-radius: 22px; padding: 24px 22px; display: grid; gap: 18px; }
 .facts-panel h2 { color: #FFFFFF; }
 .facts-list { margin: 0; display: grid; gap: 0; }
-.facts-list > div { display: grid; grid-template-columns: minmax(0, 7em) minmax(0, 1fr); gap: 12px; padding-block: 14px; border-top: 1px solid #2A4A3C; }
+.facts-list > div { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; padding-block: 14px; border-top: 1px solid #2A4A3C; }
+@media (min-width: 600px) { .facts-list > div { grid-template-columns: 13em minmax(0, 1fr); gap: 16px; } }
+.ws-split > .facts-panel { grid-column: 1 / -1; max-width: 860px; }
 .facts-list dt { font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--helios); padding-top: 3px; }
 .facts-list dd { margin: 0; font-size: 18px; font-weight: 700; }
 .facts-note { font-size: 15px; color: #DCE6E0; max-width: 34em; }
