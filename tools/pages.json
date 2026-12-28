@@ -62,9 +62,9 @@
   "logo": "svg",
   "cta_href": "en-erstgespraech.html"
  },
- "en-fuehrungskompetenz-entwickeln.html": {
-  "active": "en-fuehrungskompetenz-entwickeln.html",
-  "lang_href": "fuehrungskompetenz-entwickeln.html",
+ "en-fuehrungskompetenzen.html": {
+  "active": "en-fuehrungskompetenzen.html",
+  "lang_href": "fuehrungskompetenzen.html",
   "logo_href": "en-index.html",
   "logo": "svg",
   "cta_href": "en-erstgespraech.html"
@@ -196,42 +196,42 @@
   "cta_href": "en-erstgespraech.html"
  },
  "en-workshop-agile-leadership.html": {
-  "active": "en-fuehrungskompetenz-entwickeln.html",
+  "active": "en-fuehrungskompetenzen.html",
   "lang_href": "workshop-agile-leadership.html",
   "logo_href": "en-index.html",
   "logo": "svg",
   "cta_href": "en-erstgespraech.html"
  },
  "en-workshop-effektive-meetings.html": {
-  "active": "en-fuehrungskompetenz-entwickeln.html",
+  "active": "en-fuehrungskompetenzen.html",
   "lang_href": "workshop-effektive-meetings.html",
   "logo_href": "en-index.html",
   "logo": "svg",
   "cta_href": "en-erstgespraech.html"
  },
  "en-workshop-high-performance-teams.html": {
-  "active": "en-fuehrungskompetenz-entwickeln.html",
+  "active": "en-fuehrungskompetenzen.html",
   "lang_href": "workshop-high-performance-teams.html",
   "logo_href": "en-index.html",
   "logo": "svg",
   "cta_href": "en-erstgespraech.html"
  },
  "en-workshop-moderationskompetenz.html": {
-  "active": "en-fuehrungskompetenz-entwickeln.html",
+  "active": "en-fuehrungskompetenzen.html",
   "lang_href": "workshop-moderationskompetenz.html",
   "logo_href": "en-index.html",
   "logo": "svg",
   "cta_href": "en-erstgespraech.html"
  },
  "en-workshop-schwierige-gespraeche-feedback.html": {
-  "active": "en-fuehrungskompetenz-entwickeln.html",
+  "active": "en-fuehrungskompetenzen.html",
   "lang_href": "workshop-schwierige-gespraeche-feedback.html",
   "logo_href": "en-index.html",
   "logo": "svg",
   "cta_href": "en-erstgespraech.html"
  },
  "en-workshop-vorlage.html": {
-  "active": "en-fuehrungskompetenz-entwickeln.html",
+  "active": "en-fuehrungskompetenzen.html",
   "lang_href": "workshop-vorlage.html",
   "logo_href": "en-index.html",
   "logo": "svg",
@@ -258,9 +258,9 @@
   "logo": "svg",
   "cta_href": "erstgespraech.html"
  },
- "fuehrungskompetenz-entwickeln.html": {
-  "active": "fuehrungskompetenz-entwickeln.html",
-  "lang_href": "en-fuehrungskompetenz-entwickeln.html",
+ "fuehrungskompetenzen.html": {
+  "active": "fuehrungskompetenzen.html",
+  "lang_href": "en-fuehrungskompetenzen.html",
   "logo_href": "index.html",
   "logo": "svg",
   "cta_href": "erstgespraech.html"
@@ -392,42 +392,42 @@
   "cta_href": "erstgespraech.html"
  },
  "workshop-agile-leadership.html": {
-  "active": "fuehrungskompetenz-entwickeln.html",
+  "active": "fuehrungskompetenzen.html",
   "lang_href": "en-workshop-agile-leadership.html",
   "logo_href": "index.html",
   "logo": "svg",
   "cta_href": "erstgespraech.html"
  },
  "workshop-effektive-meetings.html": {
-  "active": "fuehrungskompetenz-entwickeln.html",
+  "active": "fuehrungskompetenzen.html",
   "lang_href": "en-workshop-effektive-meetings.html",
   "logo_href": "index.html",
   "logo": "svg",
   "cta_href": "erstgespraech.html"
  },
  "workshop-high-performance-teams.html": {
-  "active": "fuehrungskompetenz-entwickeln.html",
+  "active": "fuehrungskompetenzen.html",
   "lang_href": "en-workshop-high-performance-teams.html",
   "logo_href": "index.html",
   "logo": "svg",
   "cta_href": "erstgespraech.html"
  },
  "workshop-moderationskompetenz.html": {
-  "active": "fuehrungskompetenz-entwickeln.html",
+  "active": "fuehrungskompetenzen.html",
   "lang_href": "en-workshop-moderationskompetenz.html",
   "logo_href": "index.html",
   "logo": "svg",
   "cta_href": "erstgespraech.html"
  },
  "workshop-schwierige-gespraeche-feedback.html": {
-  "active": "fuehrungskompetenz-entwickeln.html",
+  "active": "fuehrungskompetenzen.html",
   "lang_href": "en-workshop-schwierige-gespraeche-feedback.html",
   "logo_href": "index.html",
   "logo": "svg",
   "cta_href": "erstgespraech.html"
  },
  "workshop-vorlage.html": {
-  "active": "fuehrungskompetenz-entwickeln.html",
+  "active": "fuehrungskompetenzen.html",
   "lang_href": "en-workshop-vorlage.html",
   "logo_href": "index.html",
   "logo": "svg",
