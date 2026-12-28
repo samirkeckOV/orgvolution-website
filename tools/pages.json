@@ -62,9 +62,9 @@
   "logo": "svg",
   "cta_href": "en-erstgespraech.html"
  },
- "en-fuehrungskompetenz-entwickeln.html": {
+ "en-fuehrungskompetenzen.html": {
   "active": "en-fuehrungskraefte-entwickeln.html",
-  "lang_href": "fuehrungskompetenz-entwickeln.html",
+  "lang_href": "fuehrungskompetenzen.html",
   "logo_href": "en-index.html",
   "logo": "svg",
   "cta_href": "en-erstgespraech.html"
@@ -258,9 +258,9 @@
   "logo": "svg",
   "cta_href": "erstgespraech.html"
  },
- "fuehrungskompetenz-entwickeln.html": {
+ "fuehrungskompetenzen.html": {
   "active": "fuehrungskraefte-entwickeln.html",
-  "lang_href": "en-fuehrungskompetenz-entwickeln.html",
+  "lang_href": "en-fuehrungskompetenzen.html",
   "logo_href": "index.html",
   "logo": "svg",
   "cta_href": "erstgespraech.html"
