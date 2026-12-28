@@ -75,62 +75,54 @@ img { max-width: 100%; }
 <link rel="stylesheet" href="css/chrome.css?v=e67fa962">
 
 <style id="oe-css">
-/* Organisationen entwickeln – Sprungleiste */
-.oe-hero { background: var(--wald); color: #FFFFFF; padding-block: 48px 52px; }
-.oe-hero .wrap { display: grid; gap: 20px; }
-.oe-hero h1 { font-size: clamp(44px, 12.5vw, 104px); line-height: .95; letter-spacing: -0.04em; }
-.oe-hero .lead { font-size: clamp(18px, 4.8vw, 22px); line-height: 1.6; color: #DCE6E0; max-width: 36em; padding-top: 20px; border-top: 3px solid var(--helios); }
-.oe-jump { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 69px); z-index: 15; background: rgba(255,255,255,.97); border-bottom: 1px solid var(--line); }
-.oe-jump .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding-block: 10px; }
-.oe-jump a { border: 0; display: flex; align-items: center; justify-content: center; text-align: center; gap: 10px; min-height: 64px; padding: 12px 14px; font-weight: 700; font-size: 15px; line-height: 1.25; text-decoration: none; color: var(--wald); background: var(--wald-soft); }
-.oe-jump a:first-child { border-radius: 16px 0 0 16px; border-right: 2px solid var(--wald); }
-.oe-jump a:last-child { border-radius: 0 16px 16px 0; }
-.oe-jump a .ar { flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--paper); display: flex; align-items: center; justify-content: center; font-size: 15px; }
-.oe-jump a.active { background: var(--helios); }
-.oe-jump { transition: box-shadow .25s ease; }
-.oe-jump .wrap, .oe-jump a, .oe-jump a .ar { transition: padding .25s ease, min-height .25s ease, font-size .25s ease, width .25s ease, height .25s ease, opacity .2s ease, margin .25s ease; }
-.oe-jump.is-compact { box-shadow: 0 6px 18px rgba(5,45,28,.08); }
-.oe-jump.is-compact .wrap { padding-block: 6px; }
-.oe-jump.is-compact a { min-height: 40px; padding: 6px 12px; font-size: 14px; }
-.oe-jump.is-compact a:first-child { border-radius: 12px 0 0 12px; }
-.oe-jump.is-compact a:last-child { border-radius: 0 12px 12px 0; }
-.oe-jump.is-compact a .ar { width: 0; height: 0; opacity: 0; overflow: hidden; margin-left: -10px; }
-@media (prefers-reduced-motion: reduce) { .oe-jump, .oe-jump .wrap, .oe-jump a, .oe-jump a .ar { transition: none; } }
-.tone.oe-sec { padding-block: 48px 64px; scroll-margin-top: 150px; }
-.tone-wald.oe-sec .oe-grid h2, .tone-wald.oe-sec .oe-line, .tone-wald.oe-sec .oe-help { color: #FFFFFF; }
-.tone-wald.oe-sec .oe-text p:not(.oe-help) { color: #DCE6E0; }
-
-.tone-soft.oe-sec .oe-text p { color: var(--wald); }
-.oe-grid { display: grid; gap: 22px; }
-.oe-grid h2 { font-size: clamp(32px, 8.8vw, 56px); color: var(--wald); max-width: 11em; hyphens: manual; }
-.oe-line { font-size: clamp(22px, 6vw, 30px); font-weight: 700; line-height: 1.25; color: var(--wald); padding: 16px 0 16px 18px; border-left: 5px solid var(--helios); max-width: 20em; }
-.oe-text { display: grid; gap: 16px; }
-.oe-text p { font-size: 18px; line-height: 1.65; max-width: 34em; }
-.oe-text .oe-help { font-weight: 600; color: var(--wald); }
-.oe-photo { aspect-ratio: 16 / 10; border-radius: 20px; }
-.oe-text .more { margin-top: 6px; justify-self: start; }
+/* Unterseite: Führungskräfte entwickeln — erweitert die bestehenden Komponenten */
+:root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+body { margin: 0; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+.desk-nav a[aria-current="page"], .nav a[aria-current="page"] { color: var(--wald); box-shadow: inset 0 -3px 0 var(--helios); }
+.sub-hero h1 { font-size: clamp(38px, 10.5vw, 76px); max-width: 14em; }
+.sub-hero .hero-text { gap: 16px; padding-bottom: 40px; grid-template-columns: minmax(0, 1fr); }
+.sub-hero .hero-text p { max-width: 34em; }
+.offer-cards { padding-block: 8px 56px; display: grid; gap: 20px; }
+.offer-block { display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: var(--wald-soft); }
+.offer-photo { aspect-ratio: 16 / 11; display: flex; align-items: flex-end; flex: none; }
+.offer-photo .inner { padding: 20px 22px; width: 100%; }
+.offer-photo h2 { font-size: clamp(28px, 7.6vw, 40px); hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
+.offer-text { padding: 22px 22px 26px; display: flex; flex-direction: column; gap: 14px; flex: 1; }
+.offer-text p { max-width: 34em; }
+.more { align-self: flex-start; margin-top: auto; display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; font-size: 17px; color: var(--wald); text-decoration: none; border-bottom: 3px solid var(--helios); }
+.more:hover { border-bottom-color: var(--wald); }
+.crosslink { background: var(--helios); color: var(--wald); padding-block: 56px 60px; }
+.crosslink .wrap { display: grid; gap: 20px; }
+.crosslink h2 { font-size: clamp(34px, 9.5vw, 58px); max-width: 12em; }
+.crosslink p { max-width: 34em; font-size: 18px; }
+.crosslink .btn { justify-self: start; }
+.final .lead { font-size: 19px; color: #DCE6E0; max-width: 32em; }
 @media (min-width: 900px) {
-  .oe-hero { padding-block: 88px 40px; }
-  .oe-jump { top: 74px; }
-  .oe-jump .wrap { padding-block: 14px; }
-  .oe-jump a { min-height: 76px; padding: 16px 24px; font-size: 19px; }
-  .oe-jump.is-compact .wrap { padding-block: 8px; }
-  .oe-jump.is-compact a { min-height: 46px; padding: 8px 20px; font-size: 16px; }
-  .tone.oe-sec { padding-block: 96px 104px; scroll-margin-top: 190px; }
-  .oe-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: 72px; align-items: start; }
-  .oe-head { display: grid; gap: 28px; position: sticky; top: 190px; }
+  .offer-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
 }
-</style>
-<style id="kv-css">
-.kv { padding-block: 48px 56px; }
-.kv .wrap { max-width: 820px; }
-.kv-fig { margin: 0; position: relative; padding-top: 34px; border-top: 1px solid var(--line); display: grid; gap: 14px; }
-.kv-fig::before { content: "\201C"; position: absolute; top: 18px; left: -4px; font-size: 72px; line-height: 1; font-weight: 700; color: var(--helios); }
-.kv-fig blockquote { margin: 0; padding-left: 40px; font-size: clamp(18px, 4.6vw, 22px); font-weight: 600; line-height: 1.5; color: var(--wald); }
-.kv-fig figcaption { padding-left: 40px; font-size: 15px; color: var(--muted); display: flex; align-items: center; gap: 12px; }
-.kv-img { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; flex: none; background: var(--wald-soft); }
-.kv-fig figcaption b { color: var(--wald); }
-@media (min-width: 900px) { .kv { padding-block: 72px 80px; } }
+
+/* Mobil: Angebotskarten als Karussell mit Pfeil und Punkten */
+.offer-swipe .car-dots, .offer-swipe .swipe-fade { display: none; }
+@media (max-width: 899px) {
+  .offer-swipe { position: relative; padding-bottom: 40px; }
+  .offer-cards.swipe { display: flex; gap: 12px; padding-bottom: 8px; }
+  .offer-cards.swipe > .offer-block { width: 78%; }
+  .offer-swipe .car-dots { display: flex; justify-content: center; align-items: center; gap: 2px; padding-top: 4px; }
+  .car-dots button { width: 24px; height: 24px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+  .car-dots button::before { content: ""; width: 8px; height: 8px; border-radius: 99px; background: rgba(5,45,28,.25); transition: background .2s; }
+  .car-dots button[aria-current="true"]::before { background: var(--helios); }
+  .car-dots button:focus-visible { outline: 3px solid var(--helios); border-radius: 6px; }
+  /* Spalte so hoch wie die Karten, damit der Pfeil beim Scrollen mitläuft; Verlauf nur auf dem Foto */
+  .offer-swipe .swipe-fade { display: flex; flex-direction: column; align-items: center; position: absolute; right: 0; width: 64px; top: var(--fade-top, 8px); bottom: 80px; z-index: 4; pointer-events: none; }
+  .offer-swipe .swipe-fade::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: var(--fade-h, 200px); background: linear-gradient(to left, rgba(5,45,28,.92) 10%, rgba(5,45,28,0)); }
+  .swipe-fade svg { position: sticky; top: 48vh; flex: none; box-sizing: border-box; width: 44px; height: 44px; padding: 8px; margin: 68px 0 0 4px; border-radius: 999px; background: var(--wald); color: var(--helios); animation: swipe-nudge 1.4s ease-in-out infinite; }
+}
+@keyframes swipe-nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(7px); } }
+@media (prefers-reduced-motion: reduce) { .swipe-fade svg { animation: none; } }
+@media (min-width: 900px) { .offer-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.offer-text .oe-line { font-weight: 700; }
 </style>
 
 <script src="js/consent.js" defer></script>
@@ -149,7 +141,7 @@ img { max-width: 100%; }
     <nav class="desk-nav" aria-label="Hauptnavigation">
       <div class="dd dd-wide">
         <button type="button" aria-expanded="false" aria-controls="dd-services">Angebote <svg class="chev" width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
-        <div class="dd-panel" id="dd-services" hidden><div class="dd-grid"><div class="grp"><a href="fuehrungskraefte-entwickeln.html" class="head">Führungskräfte entwickeln</a><a class="item" href="individuelles-coaching.html">Individuelles Coaching</a><a class="item" href="fuehrungskompetenzen.html">Führungskompetenzen</a><a class="item" href="leadership-programme.html">Leadership-Programme</a></div><div class="grp"><a href="organisationen-entwickeln.html" aria-current="page" class="head">Organisationen entwickeln</a><a class="item" href="organisationen-entwickeln.html#strategie">Strategie und Ausrichtung</a><a class="item" href="organisationen-entwickeln.html#arbeitsweisen">Arbeitsweisen und Verantwortung</a></div></div></div>
+        <div class="dd-panel" id="dd-services" hidden><div class="dd-grid"><div class="grp"><a href="fuehrungskraefte-entwickeln.html" class="head">Führungskräfte entwickeln</a><a class="item" href="individuelles-coaching.html">Individuelles Coaching</a><a class="item" href="fuehrungskompetenzen.html">Führungskompetenzen</a><a class="item" href="leadership-programme.html">Leadership-Programme</a></div><div class="grp"><a href="organisationen-entwickeln.html" aria-current="page" class="head">Organisationen entwickeln</a><a class="item" href="strategie-und-ausrichtung.html">Strategie und Ausrichtung</a><a class="item" href="arbeitsweisen-und-verantwortung.html">Arbeitsweisen und Verantwortung</a></div></div></div>
       </div>
       <a href="events.html">Events</a>
       <a href="perspektiven.html">Perspektiven</a>
@@ -171,7 +163,7 @@ img { max-width: 100%; }
   <nav class="nav" id="mobile-nav" aria-label="Mobile Navigation" hidden>
     <div class="wrap">
       <ul>
-        <li><details><summary>Angebote <svg class="chev" width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></summary><div class="sub"><div class="grp"><a href="fuehrungskraefte-entwickeln.html" class="head">Führungskräfte entwickeln</a><a class="item" href="individuelles-coaching.html">Individuelles Coaching</a><a class="item" href="fuehrungskompetenzen.html">Führungskompetenzen</a><a class="item" href="leadership-programme.html">Leadership-Programme</a></div><div class="grp"><a href="organisationen-entwickeln.html" aria-current="page" class="head">Organisationen entwickeln</a><a class="item" href="organisationen-entwickeln.html#strategie">Strategie und Ausrichtung</a><a class="item" href="organisationen-entwickeln.html#arbeitsweisen">Arbeitsweisen und Verantwortung</a></div></div></details></li>
+        <li><details><summary>Angebote <svg class="chev" width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></summary><div class="sub"><div class="grp"><a href="fuehrungskraefte-entwickeln.html" class="head">Führungskräfte entwickeln</a><a class="item" href="individuelles-coaching.html">Individuelles Coaching</a><a class="item" href="fuehrungskompetenzen.html">Führungskompetenzen</a><a class="item" href="leadership-programme.html">Leadership-Programme</a></div><div class="grp"><a href="organisationen-entwickeln.html" aria-current="page" class="head">Organisationen entwickeln</a><a class="item" href="strategie-und-ausrichtung.html">Strategie und Ausrichtung</a><a class="item" href="arbeitsweisen-und-verantwortung.html">Arbeitsweisen und Verantwortung</a></div></div></details></li>
         <li><a href="events.html">Events</a></li>
         <li><a href="perspektiven.html">Perspektiven</a></li>
         <li><details><summary>Über uns <svg class="chev" width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></summary><div class="sub"><a href="ueber-uns.html">Team</a><a href="arbeitsweise-1.html">Arbeitsweise</a></div></details></li>
@@ -196,51 +188,36 @@ img { max-width: 100%; }
     </div>
   </section>
 
-  <nav class="jumpbar oe-jump" aria-label="Zu den Themen springen">
-    <div class="wrap">
-      <a href="#strategie" data-target="strategie"><span>Strategie und Ausrichtung</span></a>
-      <a href="#arbeitsweisen" data-target="arbeitsweisen"><span>Arbeitsweisen und Verantwortung</span></a>
-    </div>
-  </nav>
-
-  <section class="tone tone-wald oe-sec" id="strategie" aria-labelledby="strategie-titel">
-    <div class="wrap oe-grid">
-      <div class="oe-head">
-        <h2 id="strategie-titel">Strategie und Ausrichtung</h2>
-        <p class="oe-line">Das Steuerrad bewegt sich mal hierhin, mal dorthin.</p>
-        <div class="photo oe-photo"><img src="img/strategie-runde.jpg" alt="" style="object-position:50% 40%"></div>
+  <section class="offer-swipe" aria-label="Angebote">
+  <div class="wrap offer-cards swipe">
+    <section class="offer-block" id="strategie" aria-labelledby="strategie-titel">
+      <div class="photo scrim offer-photo">
+        <img src="img/strategie-runde.jpg" alt="" style="object-position:50% 40%">
+        <div class="inner"><h2 id="strategie-titel">Strategie und Ausrichtung</h2></div>
       </div>
-      <div class="oe-text">
+      <div class="offer-text">
+        <p class="oe-line">Das Steuerrad bewegt sich mal hierhin, mal dorthin.</p>
         <p>Manchmal ist unklar, was eine Organisation eigentlich erreichen will und warum. Ziele bleiben abstrakt, Prioritäten widersprechen sich oder es fehlt eine gemeinsame Vorstellung davon, was aus der Strategie für die tägliche Arbeit folgt.</p>
-        <p class="oe-help">Wir helfen euch, zu klären, was ihr erreichen wollt, warum es wichtig ist und wie daraus eine klare Ausrichtung für die Organisation und ihre Entscheidungen entsteht.</p>
+        <p>Wir helfen euch, zu klären, was ihr erreichen wollt, warum es wichtig ist und wie daraus eine klare Ausrichtung für die Organisation und ihre Entscheidungen entsteht.</p>
         <a class="more" href="strategie-und-ausrichtung.html">Mehr zu Strategie und Ausrichtung →</a>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="tone tone-soft oe-sec" id="arbeitsweisen" aria-labelledby="arbeitsweisen-titel">
-    <div class="wrap oe-grid">
-      <div class="oe-head">
-        <h2 id="arbeitsweisen-titel">Arbeitsweisen und Verantwortung</h2>
-        <p class="oe-line">Alle rudern, aber nicht unbedingt im gleichen Takt.</p>
-        <div class="photo oe-photo"><img src="img/arbeitsweisen.jpg" alt="" style="object-position:50% 45%"></div>
+    <section class="offer-block" id="arbeitsweisen" aria-labelledby="arbeitsweisen-titel">
+      <div class="photo scrim offer-photo">
+        <img src="img/arbeitsweisen.jpg" alt="" style="object-position:50% 45%">
+        <div class="inner"><h2 id="arbeitsweisen-titel">Arbeitsweisen und Verantwortung</h2></div>
       </div>
-      <div class="oe-text">
+      <div class="offer-text">
+        <p class="oe-line">Alle rudern, aber nicht unbedingt im gleichen Takt.</p>
         <p>Manchmal ist die Richtung klar, aber die Zusammenarbeit funktioniert nicht so, wie sie sollte. Verantwortlichkeiten sind unklar, Entscheidungen werden nicht umgesetzt und Arbeitsweisen passen nicht zusammen.</p>
-        <p class="oe-help">Wir gestalten mit euch Strukturen, Verantwortlichkeiten und Arbeitsweisen, die dafür sorgen, dass Entscheidungen im Alltag ankommen und alle gemeinsam vorankommen.</p>
+        <p>Wir gestalten mit euch Strukturen, Verantwortlichkeiten und Arbeitsweisen, die dafür sorgen, dass Entscheidungen im Alltag ankommen und alle gemeinsam vorankommen.</p>
         <a class="more" href="arbeitsweisen-und-verantwortung.html">Mehr zu Arbeitsweisen und Verantwortung →</a>
       </div>
-    </div>
+    </section>
+  </div>
   </section>
-  <!-- Kundenstimme übernommen von orgvolution.de (Wortlaut unverändert) -->
-  <section class="kv" aria-label="Kundenstimme">
-    <div class="wrap">
-      <figure class="kv-fig">
-        <blockquote>„Vielen Dank. Ich habe OrgVolution ganzheitlich und systemisch wahrgenommen. OrgVolution ist extrem gut darin, von den Symptomen die Ursache von Herausforderungen zu ermitteln und daran anzusetzen. Man merkt, dass hier PraktikerInnen am Werk sind, die ähnliche Jobs täglich machen oder gemacht haben. Die OrgVolution Trainer sind sowohl tief in agilem Arbeiten und neuer Führung beheimatet, aber können uns genau da abholen, wo wir als Organisation stehen.“</blockquote>
-        <figcaption lang="de"><img class="kv-img" src="img/kunden/matthias.jpg" alt="Matthias" width="80" height="80" loading="lazy"><span><b>Matthias</b> · Director People &amp; Culture, MCI Deutschland GmbH</span></figcaption>
-      </figure>
-    </div>
-  </section>
+
   <section class="crosslink" aria-labelledby="erfahrung-titel">
     <div class="wrap">
       <h2 id="erfahrung-titel">Organisations&shy;design und&nbsp;&#8209;entwicklung aus eigener Erfahrung</h2>
@@ -251,7 +228,7 @@ img { max-width: 100%; }
 
   <section class="final" id="kalender" aria-labelledby="final-titel">
     <div class="wrap">
-      <h2 id="final-titel">Was beschäftigt euch <em>an eurem System?</em></h2>
+      <h2 id="final-titel">Was beschäftigt euch <em>beim Thema Organisations&shy;entwicklung?</em></h2>
       <p class="lead">Lasst uns darüber sprechen. Gemeinsam finden wir heraus, wo ihr ansetzen könnt und was euch weiterbringt.</p>
       <a class="btn btn-primary" href="erstgespraech.html">Erstgespräch vereinbaren</a>
       <p class="cta-note">Kostenlos · 60 Minuten · per Video</p>
@@ -286,31 +263,43 @@ img { max-width: 100%; }
   btn.addEventListener('click', function () { setOpen(nav.hidden); });
   nav.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
 })();
+</script>
+<script>
 (function () {
-  var links = document.querySelectorAll('.jumpbar a');
-  if (!('IntersectionObserver' in window)) return;
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (!e.isIntersecting) return;
-      links.forEach(function (a) { a.classList.toggle('active', a.dataset.target === e.target.id); });
+  var sec = document.querySelector('.offer-swipe'), sw = sec && sec.querySelector('.swipe');
+  if (!sw) return;
+  var cards = [].slice.call(sw.children), n = cards.length;
+  var dots = document.createElement('div');
+  dots.className = 'car-dots';
+  var btns = cards.map(function (c, k) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Karte ' + (k + 1) + ' / ' + n);
+    b.addEventListener('click', function () {
+      sw.scrollTo({ left: (sw.scrollWidth - sw.clientWidth) * k / (n - 1), behavior: 'smooth' });
     });
-  }, { rootMargin: '-45% 0px -50% 0px' });
-  document.querySelectorAll('.tone').forEach(function (s) { io.observe(s); });
-})();
-</script>
-<script>
-(function () {
-  var h = document.querySelector('header.top'), j = document.querySelector('.oe-jump');
-  function fit() { j.style.top = (h.getBoundingClientRect().height + (parseFloat(getComputedStyle(h).top) || 0) - 1) + 'px'; }
-  fit(); window.addEventListener('resize', fit);
-})();
-</script>
-<script>
-(function () {
-  var j = document.querySelector('.oe-jump'), hero = document.querySelector('.oe-hero');
-  if (!j) return;
-  function upd() { var lim = hero ? hero.getBoundingClientRect().bottom : 0; j.classList.toggle('is-compact', lim < 160 && window.scrollY > 40); }
-  upd(); window.addEventListener('scroll', upd, { passive: true });
+    dots.appendChild(b);
+    return b;
+  });
+  sw.insertAdjacentElement('afterend', dots);
+  var fade = document.createElement('div');
+  fade.className = 'swipe-fade';
+  fade.setAttribute('aria-hidden', 'true');
+  fade.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>';
+  sec.appendChild(fade);
+  function update() {
+    var max = sw.scrollWidth - sw.clientWidth;
+    var k = max > 8 ? Math.round(sw.scrollLeft / max * (n - 1)) : 0;
+    btns.forEach(function (b, i) { if (i === k) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+    var photo = sw.querySelector('img').getBoundingClientRect();
+    fade.style.setProperty('--fade-top', (photo.top - sec.getBoundingClientRect().top) + 'px');
+    fade.style.setProperty('--fade-h', photo.height + 'px');
+    fade.hidden = max < 8 || sw.scrollLeft > max - 8;
+  }
+  sw.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  window.addEventListener('load', update);
+  update();
 })();
 </script>
 </body>
